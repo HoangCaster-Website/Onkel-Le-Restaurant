@@ -57,6 +57,25 @@
   border: 0;
   background: #000;
   cursor: pointer;
+  scroll-margin-top: 260px;
+}
+
+@media (max-width: 750px), (hover: none) and (pointer: coarse) {
+  .archive-gallery {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 750px) {
+  .static-gallery-image {
+    scroll-margin-top: 180px;
+  }
+}
+
+@media (hover: none) and (pointer: coarse) {
+  #comp-m1uj6wuf {
+    --scrollbar-width: 0px;
+  }
 }
 
 .site-dialog.static-panel {
@@ -136,34 +155,84 @@ body:has(.static-gallery-overlay:target) :is(#site-root, [data-hook="consent-ban
 }
 
 .static-booking-select {
-  position: absolute;
-  inset: 0;
+  display: block;
+  appearance: none;
   width: 100%;
-  height: 100%;
-  min-height: 38px;
+  height: calc(var(--formBoxFieldHeight, 40) * 1px);
   box-sizing: border-box;
-  padding: 0 36px 0 12px;
-  border: 1px solid currentColor;
-  color: inherit;
-  background: var(--wst-main-background-color, #fff);
-  font: inherit;
+  padding: 0 36px 0 11px;
+  border: 1px solid rgba(var(--formBoxBorderColor-rgb, 185, 185, 185), .6);
+  color: rgb(var(--formBoxLabelColor, 185, 185, 185));
+  background: #000;
+  font: var(--formBoxLabelFont, 16px/1.5 Arial, sans-serif);
+  cursor: pointer;
 }
 
 .static-booking-select option {
-  color: #111;
-  background: #fff;
+  color: #b9b9b9;
+  background: #000;
 }
 
 .static-select-shell {
   position: relative;
 }
 
-[data-hook="date-input"]::-webkit-calendar-picker-indicator {
+.static-select-shell::after {
+  position: absolute;
+  inset: 50% 15px auto auto;
+  width: 9px;
+  height: 9px;
+  border: solid #b9b9b9;
+  border-width: 0 1px 1px 0;
+  transform: translateY(-70%) rotate(45deg);
+  pointer-events: none;
+  content: "";
+}
+
+.static-booking-date {
+  position: relative;
+}
+
+.static-booking-date input[type="date"] {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  padding-block: 0;
+  padding-inline: 0;
+  color-scheme: dark;
+}
+
+.static-booking-date input::-webkit-calendar-picker-indicator {
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  opacity: .73;
   cursor: pointer;
 }
 
-input[data-hook="date-input"] {
-  color: #333;
+.static-booking-date-value {
+  position: absolute;
+  inset: 50% auto auto 12px;
+  transform: translateY(-50%);
+  color: #b9b9b9;
+  font: var(--formBoxLabelFont, 16px/1.5 Arial, sans-serif);
+  pointer-events: none;
+}
+
+.static-booking-date:focus-within .static-booking-date-value {
+  display: none;
+}
+
+.static-booking-date:has(.static-booking-date-value:not([hidden])):not(:focus-within) input[type="date"] {
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.static-booking-select:focus-visible,
+.static-booking-date:focus-within {
+  outline: 2px solid #b9b9b9;
+  outline-offset: 2px;
 }
 
 .static-country-wrapper {
@@ -258,18 +327,91 @@ input[data-hook="date-input"] {
   scroll-margin-top: var(--static-anchor-offset, 220px);
 }
 
-.static-map-link {
-  display: grid;
-  place-content: center;
-  gap: .5em;
-  box-sizing: border-box;
+.static-map {
+  display: block;
   width: 100%;
   height: 100%;
-  padding: 1rem;
+  border: 0;
   background: #f2f1ee;
-  color: #202522;
-  font: 16px/1.4 Arial, sans-serif;
-  text-align: center;
+}
+
+@media (max-width: 1000px) {
+  [data-archive-page] :is([data-hook="reservation-addon-form__root"], [data-hook="reservations-form__root"])
+    :is([data-hook="dropdown-label"], [data-hook="label"]) {
+    font-size: 14px !important;
+    line-height: 1.4 !important;
+  }
+
+  #comp-m7x0fz9p .sqSFvOR {
+    padding-inline: 0;
+  }
+}
+
+@media (max-width: 750px) {
+  #comp-m7x0fz9p {
+    max-width: calc(100% - 36px);
+    height: auto;
+  }
+
+  #comp-m7x0fz9p .sqSFvOR {
+    min-width: 0;
+    padding-block: 0;
+  }
+
+  #comp-m7x0fz9p .sdrWns2 {
+    margin-bottom: calc(var(--spaceBetweenTitleAndDescriptionPackedLayout) * 1px);
+  }
+
+  #comp-m7x0fz9p .sttyble {
+    height: calc(var(--spaceBetweenTextAndFormPackedLayout) * 1px);
+  }
+
+  #comp-m7x0fz9p :is(.sEZCr00, .svhfTWU),
+  [data-hook="reservations__root"] [data-hook="reservations-form__root"] {
+    flex-direction: column;
+  }
+
+  #comp-m7x0fz9p .sEZCr00 {
+    gap: calc(var(--spaceBetweenFormAndButtonPackedLayout) * 1px);
+  }
+
+  #comp-m7x0fz9p .s__7qvbZH {
+    flex: none;
+    width: 100%;
+  }
+
+  #comp-m7x0fz9p .s__15v9m1 {
+    align-self: stretch;
+  }
+
+  [data-archive-page="reservations"] [data-hook="reservations__root"] {
+    padding: 20px 0 60px;
+  }
+
+  [data-hook="reservations__root"] h1 {
+    font-size: 28px;
+  }
+
+  [data-hook="reservations__root"] .slp_kWW {
+    display: none;
+  }
+
+  #comp-m7x0fz9p [data-hook="reservation-addon__submitButton"],
+  [data-hook="reservations__root"] [data-hook="reserve-button__button"] {
+    width: 100%;
+  }
+
+  [data-hook="reservations__root"] [data-hook="reserve-button__button"] {
+    padding: 10px 16px;
+    line-height: 1.3;
+  }
+}
+
+@media (max-width: 750px) and (pointer: coarse) {
+  #comp-m7zdochg,
+  #comp-m7zdycuq {
+    --scrollbar-width: 0px;
+  }
 }
 
 @media (max-width: 640px) {

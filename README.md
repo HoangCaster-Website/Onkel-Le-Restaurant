@@ -6,7 +6,7 @@ Mở **[index.html](index.html)** ở thư mục gốc bằng Chrome hoặc Edge
 
 - [Trang chủ](index.html), [thực đơn](website/html-css/menu.html), [đặt món](website/html-css/online-ordering.html), [đặt bàn](website/html-css/reservations.html) và [liên hệ](website/html-css/blank.html).
 - [Trải nghiệm](website/html-css/experiences.html), [chi tiết trải nghiệm](website/html-css/experience-details.html), [quyền riêng tư](website/html-css/datenschutz.html) và [thông tin pháp lý](website/html-css/impresssum.html).
-- Bố cục và nội dung tiếng Đức dùng dữ liệu có sẵn trong dự án. Trình duyệt xử lý menu, thư viện 17 ảnh, video, danh mục và chi tiết của 171 món bằng các điều khiển HTML. Khối địa chỉ mở Google Maps khi bấm.
+- Bố cục và nội dung tiếng Đức dùng dữ liệu có sẵn trong dự án. Trình duyệt xử lý menu, thư viện 17 ảnh, video, danh mục và chi tiết của 171 món bằng các điều khiển HTML. Trang chủ và trang liên hệ hiển thị bản đồ Google Maps.
 - Trang đặt món, đặt bàn và liên hệ hiển thị giao diện xem trước, với liên kết gọi điện hoặc gửi email trực tiếp cho nhà hàng.
 
 ## Chỉnh sửa
