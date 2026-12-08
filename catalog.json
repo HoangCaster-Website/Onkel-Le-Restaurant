@@ -1,0 +1,2522 @@
+[
+  {
+    "id": "gruppe-1",
+    "name": "Suppen",
+    "items": [
+      {
+        "id": "1-1",
+        "name": "1. Miso Suppe",
+        "price": 490,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Tofu, Seetang, Schnittlauch",
+        "sourceId": "d6492e4c-739b-485d-8ed6-654acb0f4084"
+      },
+      {
+        "id": "1-2",
+        "name": "2. Salmon Suppe",
+        "price": 550,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Seetang, Schnittlauch, Lachs",
+        "sourceId": "f1d1f38f-9b9b-40da-b8f3-03d77598bc8e"
+      },
+      {
+        "id": "1-3",
+        "name": "3. Tom-Yum Suppe(Säuerlich, Scharf)",
+        "price": 550,
+        "variants": [
+          {
+            "name": "A. Tofu",
+            "price": 550
+          },
+          {
+            "name": "B. Hähnchen",
+            "price": 550
+          },
+          {
+            "name": "C. Garnelen",
+            "price": 690
+          }
+        ],
+        "available": true,
+        "notes": true,
+        "details": "Säuerlich und scharf. Zutat nach Wahl.",
+        "sourceId": "1e1879af-88f5-42ca-8177-e02bd9b17cf7"
+      },
+      {
+        "id": "1-4",
+        "name": "4. Wan-Tan Suppe",
+        "price": 550,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Wan-Tan, Hackfleisch, Gemüse, Koriander, Röstzwiebeln",
+        "sourceId": "7ab36f5b-2687-46ef-b53b-e365c5ab4692"
+      },
+      {
+        "id": "1-5",
+        "name": "5. Tom-Kha Suppe",
+        "price": 550,
+        "variants": [
+          {
+            "name": "A. Tofu",
+            "price": 550
+          },
+          {
+            "name": "B. Hähnchen",
+            "price": 550
+          },
+          {
+            "name": "C. Garnelen",
+            "price": 690
+          }
+        ],
+        "available": true,
+        "notes": true,
+        "details": "Kokosmilch, Zitronengras, Champignons, Thai-Kräuter, Tomaten, Zwiebeln",
+        "sourceId": "727d2223-0937-413b-8a13-e6687605e25d"
+      }
+    ]
+  },
+  {
+    "id": "gruppe-2",
+    "name": "Salat",
+    "items": [
+      {
+        "id": "2-1",
+        "name": "6. Wakame Salat",
+        "price": 490,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Seetang, Sesam, Salat",
+        "sourceId": "ca4dd8d4-0882-444c-ba87-aa32ca98c9b7"
+      },
+      {
+        "id": "2-2",
+        "name": "7. Kimchi Salat",
+        "price": 490,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Gemüse, Chinakohl",
+        "sourceId": "d8cbde79-7dfc-4edb-99ce-e31a03696cf4"
+      },
+      {
+        "id": "2-3",
+        "name": "8. Mango Salat",
+        "price": 690,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Mango, Kräuter, Erdnüsse",
+        "sourceId": "57b94d2e-f940-4cb4-a1eb-71d189f97bcb"
+      },
+      {
+        "id": "2-4",
+        "name": "9. Papaya Salat (A)",
+        "price": 690,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Papaya, Garnelen, Kirschtomaten, Salat",
+        "sourceId": "d3f58705-42bf-42eb-81e7-dde492477a4f"
+      },
+      {
+        "id": "2-5",
+        "name": "10. Bankok Salat (H,F)",
+        "price": 690,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Kirschtomaten, Salat, Masago",
+        "sourceId": "b804dc42-eb3d-4c90-89ba-183699d1cf3e"
+      },
+      {
+        "id": "2-6",
+        "name": "11. Lachs-Avocado Tartar (F)",
+        "price": 790,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Lachs, Avocado, Gurke, Seetang, Mais, Edamame, Cocktailsauce, Teriyaki",
+        "sourceId": "d0ad6af6-a33e-410b-955c-a0213639112a"
+      },
+      {
+        "id": "2-7",
+        "name": "12. Ponzu Soul",
+        "price": 1090,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Avocado, Ponzu, Teriyaki, Lachs",
+        "sourceId": "55216516-cc6a-4c7c-8b92-2a22918dc9a3"
+      },
+      {
+        "id": "2-8",
+        "name": "13. Grilled Seafood",
+        "price": 1290,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Jakobsmuscheln, Salat",
+        "sourceId": "80fd675f-ce43-4ed6-8fe0-96a84f6269c4"
+      }
+    ]
+  },
+  {
+    "id": "gruppe-3",
+    "name": "Vorspeisen",
+    "items": [
+      {
+        "id": "3-1",
+        "name": "14. Edamame",
+        "price": 550,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Sojabohnen, Meersalz",
+        "sourceId": "10a9bc22-f254-48c7-bca6-6d6fc5e9588f"
+      },
+      {
+        "id": "3-2",
+        "name": "15. Yakitori",
+        "price": 550,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Hähnchen",
+        "sourceId": "96876cc3-fbc2-4dc8-8b4f-766d3cb7515d"
+      },
+      {
+        "id": "3-3",
+        "name": "16. Golden Light",
+        "price": 490,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Tofu",
+        "sourceId": "3161c463-2cdb-4b57-87f3-5b1f9aa6776e"
+      },
+      {
+        "id": "3-4",
+        "name": "17. Thai Aubergine",
+        "price": 590,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Aubergine, Basilikum",
+        "sourceId": "867b3bd7-55a6-434d-bc2a-35f739fe94c8"
+      },
+      {
+        "id": "3-5",
+        "name": "18. Gyoza",
+        "price": 590,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Teigtaschen, Gemüse, Hähnchen",
+        "sourceId": "aaf422ce-5de7-4770-9abb-8c39a962a161"
+      },
+      {
+        "id": "3-6",
+        "name": "19. Veggie Gyoza",
+        "price": 590,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Teigtaschen, Gemüse",
+        "sourceId": "fb49d413-782d-4fc7-978f-a0a055bb24c8"
+      },
+      {
+        "id": "3-7",
+        "name": "20. Veggie Dumling",
+        "price": 550,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Teigtaschen, Gemüse",
+        "sourceId": "80dfcd3b-fbc7-4eee-b13a-3965265f9043"
+      },
+      {
+        "id": "3-8",
+        "name": "21. Ha Cao",
+        "price": 650,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Teigtaschen, Garnelen, Unagi, Sesam",
+        "sourceId": "53c169d8-eed8-4868-b4b7-0b8f76c27b7c"
+      },
+      {
+        "id": "3-9",
+        "name": "22. Honig Karage",
+        "price": 590,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Hähnchen, Honigsauce",
+        "sourceId": "4ae6dc3e-2298-447f-af20-f63c79392d1e"
+      },
+      {
+        "id": "3-10",
+        "name": "24. Süßkartoffeln",
+        "price": 550,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Süßkartoffel, Cocktailsauce, Ketchup",
+        "sourceId": "ebfa2ae1-0912-4777-a346-1d89e4487b21"
+      },
+      {
+        "id": "3-11",
+        "name": "25. Sommerrolle",
+        "price": 550,
+        "variants": [
+          {
+            "name": "A. Tofu",
+            "price": 550
+          },
+          {
+            "name": "B. Hähnchen",
+            "price": 550
+          },
+          {
+            "name": "C. Garnelen",
+            "price": 690
+          }
+        ],
+        "available": true,
+        "notes": true,
+        "details": "Reisnudeln, Gurke, Salat, Fischsauce",
+        "sourceId": "7f0655fb-6347-4a43-aea6-1a6f265b1128"
+      },
+      {
+        "id": "3-12",
+        "name": "26. Frühlingsrolle",
+        "price": 550,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Frühlingsrollen, Hackfleisch, Gemüse, Knoblauch, Zwiebeln, Fischsauce",
+        "sourceId": "6fd61637-6413-43cb-8a73-afc270f849e6"
+      },
+      {
+        "id": "3-13",
+        "name": "27. Mini Frühlingsrollen",
+        "price": 490,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Frühlingsrollen mit vegetarischer Füllung.",
+        "sourceId": "48f9e0f4-4e56-4112-a4f7-e555d244c947"
+      },
+      {
+        "id": "3-14",
+        "name": "28. Lalot",
+        "price": 550,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Gegrilltes Rindfleisch in Betelblättern, dazu Dressing.",
+        "sourceId": "4afcdd10-e060-4762-b89f-6f854101f8c3"
+      },
+      {
+        "id": "3-15",
+        "name": "29. Royal Duck",
+        "price": 790,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Ente, BBQ-Sauce",
+        "sourceId": "2d46de12-72f4-4ad4-89b2-924156ca9ffb"
+      },
+      {
+        "id": "3-16",
+        "name": "30. Tom Chien Com (2Stk.)",
+        "price": 690,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Garnelen, Reisflocken",
+        "sourceId": "a9cbd819-8b76-4af0-b25c-fd8b6ac42daf"
+      },
+      {
+        "id": "3-17",
+        "name": "31. Vit Cuon",
+        "price": 550,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Ente, Pfeffersauce, Pfannkuchen",
+        "sourceId": "1cc207ed-e26d-4cd3-ac7c-21f433e05a78"
+      },
+      {
+        "id": "3-18",
+        "name": "32. Crew Love Tapas (pro Per.)",
+        "price": 1990,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Gemischte Vorspeisen zum Teilen. Preis je Person.",
+        "sourceId": "cbaf36cc-89aa-4ee9-8596-8d5a68dca9c8"
+      },
+      {
+        "id": "3-19",
+        "name": "33. Edamame Sweet & Sour Spicy",
+        "price": 790,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Sojabohnen, Chili und Knoblauch mit süß-saurer Sauce.",
+        "sourceId": "e61f2a10-223d-4cb9-ae4e-870135576029"
+      }
+    ]
+  },
+  {
+    "id": "gruppe-4",
+    "name": "Salat Hauptgericht",
+    "items": [
+      {
+        "id": "4-1",
+        "name": "34. Big Salad Lover",
+        "price": 1490,
+        "variants": [
+          {
+            "name": "A. Tofu",
+            "price": 1490
+          },
+          {
+            "name": "B. Gegrilltes Hähnchenbrustfilet",
+            "price": 1590
+          },
+          {
+            "name": "C. Entrecôte",
+            "price": 2190
+          },
+          {
+            "name": "D. Gegrillte Barbarie-Entenbrust",
+            "price": 1890
+          },
+          {
+            "name": "E. Wildfang Riesengarnelen",
+            "price": 1890
+          },
+          {
+            "name": "F. Gegrilltes Lachsfilet",
+            "price": 1790
+          },
+          {
+            "name": "G. Gegrilltes Thunfischfilet",
+            "price": 2090
+          }
+        ],
+        "available": true,
+        "notes": true,
+        "details": "Salat, Avocado, Kirschtomaten, Sprossen, Radieschen, Erdnüsse, Chili, Limette",
+        "sourceId": "e218ae48-8c8d-4681-9d14-ca9e0bf5ccc0"
+      }
+    ]
+  },
+  {
+    "id": "gruppe-5",
+    "name": "Große Suppen",
+    "items": [
+      {
+        "id": "5-1",
+        "name": "35. Pho Chay (Tofu Vegan)",
+        "price": 1490,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Vegane Gemüsebrühe, Reisbandnudeln, Tofu, Gemüse, Sojasprossen, Koriander und Frühlingszwiebeln.",
+        "sourceId": "34d91cfd-3fad-4264-8b3b-9e6d332b217c"
+      },
+      {
+        "id": "5-2",
+        "name": "36. Pho Hanoi",
+        "price": 1490,
+        "variants": [
+          {
+            "name": "A. Tofu",
+            "price": 1490
+          },
+          {
+            "name": "B. Hühnerfleisch",
+            "price": 1490
+          },
+          {
+            "name": "C. Rindfleisch",
+            "price": 1490
+          },
+          {
+            "name": "D. Garnelen",
+            "price": 1690
+          }
+        ],
+        "available": true,
+        "notes": true,
+        "details": "Rinderbrühe mit Sternanis, Zimt und Ingwer. Dazu Reisbandnudeln, Sprossen und Kräuter.",
+        "sourceId": "e16569ed-c474-43db-9104-dde83ddb9388"
+      },
+      {
+        "id": "5-3",
+        "name": "37. Udon Suppe",
+        "price": 1490,
+        "variants": [
+          {
+            "name": "A. Tofu",
+            "price": 1490
+          },
+          {
+            "name": "B. Hühnerfleisch",
+            "price": 1490
+          },
+          {
+            "name": "C. Rindfleisch",
+            "price": 1490
+          },
+          {
+            "name": "D. Garnelen",
+            "price": 1690
+          },
+          {
+            "name": "E.Spezial:Jakobsmuschel, Garnelen, Lachs",
+            "price": 1890
+          }
+        ],
+        "available": true,
+        "notes": true,
+        "details": "Udonnudeln, Gemüse, Frühlingszwiebeln, Koriander",
+        "sourceId": "fab82c6c-5e6b-42a9-a1e2-5f180e0c6ed5"
+      },
+      {
+        "id": "5-4",
+        "name": "38. Bun Bo Hue",
+        "price": 1490,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Reisnudeln, Rindfleisch, Zitronengras, Koriander, Zwiebeln, Kräuter",
+        "sourceId": "5de7ed9c-837e-4f8e-a78b-199820435816"
+      }
+    ]
+  },
+  {
+    "id": "gruppe-6",
+    "name": "Bento Box",
+    "items": [
+      {
+        "id": "6-1",
+        "name": "B1. Bento BBQ",
+        "price": 1890,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Rindfleisch, Zwiebeln, Reis, BBQ-Sauce",
+        "sourceId": "ad93b245-9400-43f2-b073-5a217b3c6e74"
+      },
+      {
+        "id": "6-2",
+        "name": "B2. Bento Chicken",
+        "price": 1890,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Hähnchen, Süßkartoffel, Omelett, Sesam",
+        "sourceId": "fa9093ea-e03c-458c-b28b-88334f6bb474"
+      },
+      {
+        "id": "6-3",
+        "name": "B3. Bento Sake Teriyaki",
+        "price": 1990,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Lachs, Teriyaki, Omelett",
+        "sourceId": "81860aba-5d44-4401-8261-1a11c64df9fc"
+      },
+      {
+        "id": "6-4",
+        "name": "B4. Bento Tofu",
+        "price": 1790,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Tofu, Omelett",
+        "sourceId": "d83fac65-f6a6-4c10-97f7-7ce956cdbf65"
+      },
+      {
+        "id": "6-5",
+        "name": "B5. Bento Chicken Keule",
+        "price": 1890,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Hähnchen, Omelett",
+        "sourceId": "5682ae6f-37e0-478d-bb09-0b8c4d89b918"
+      },
+      {
+        "id": "6-6",
+        "name": "B6. Bento Karaage",
+        "price": 1890,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Hähnchen, Honigsauce",
+        "sourceId": "7b8f7ec6-78cb-47aa-b321-6c92f5b3a19a"
+      }
+    ]
+  },
+  {
+    "id": "gruppe-7",
+    "name": "Reisnudel-Gerichte",
+    "items": [
+      {
+        "id": "7-1",
+        "name": "39. Bun Nem Street Food",
+        "price": 1490,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Reisnudeln, Frühlingsrollen, Salat, Kräuter",
+        "sourceId": "abd83f57-b04f-44c7-b204-12899d3410d5"
+      },
+      {
+        "id": "7-2",
+        "name": "40. Bun Tofu",
+        "price": 1490,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Reisnudeln, Tofu, Kräuter, Erdnüsse, Salat, Sprossen",
+        "sourceId": "49c7a92e-febf-48b7-81bd-2178bf0c0aaa"
+      },
+      {
+        "id": "7-3",
+        "name": "41. Bun Nam Bo",
+        "price": 1590,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Reisnudeln, Rindfleisch, Kräuter, Erdnüsse, Salat, Sprossen",
+        "sourceId": "61e598f0-1af1-4e3f-a72e-2cffc32d5930"
+      },
+      {
+        "id": "7-4",
+        "name": "42. Bun Cha La Lot",
+        "price": 1590,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Betelblätter, Rinderhack, Schweinehack, Reisnudeln, Salat, Sprossen",
+        "sourceId": "ba06f9bc-d3c6-4f2d-8c58-ea7812180a14"
+      },
+      {
+        "id": "7-5",
+        "name": "43. Mien Tron",
+        "price": 1490,
+        "variants": [
+          {
+            "name": "A. Tofu",
+            "price": 1490
+          },
+          {
+            "name": "B. Hähnchen",
+            "price": 1490
+          },
+          {
+            "name": "C. Rindfleisch",
+            "price": 1590
+          },
+          {
+            "name": "D. Garnelen",
+            "price": 1690
+          }
+        ],
+        "available": true,
+        "notes": true,
+        "details": "Glasnudeln, Salat, Kräuter, Koriander, Röstzwiebeln, Erdnüsse",
+        "sourceId": "3d1e4ed1-01c5-4694-8c38-190408761c09"
+      }
+    ]
+  },
+  {
+    "id": "gruppe-8",
+    "name": "Donburi",
+    "items": [
+      {
+        "id": "8-1",
+        "name": "44. Tofu Teriyaki Don",
+        "price": 1490,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Tofu, Kimchi, Salat, Teriyaki, Sesam, Reis",
+        "sourceId": "6ec20731-b49b-4670-9b1c-cbfbca751fc7"
+      },
+      {
+        "id": "8-2",
+        "name": "45. Lachs Teriyaki Don",
+        "price": 1790,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Lachs, Kimchi, Teriyaki, Salat, Sesam",
+        "sourceId": "2a61b271-9b48-4d69-90c6-b9885b0ae386"
+      },
+      {
+        "id": "8-3",
+        "name": "46. Chicken Teriyaki Don",
+        "price": 1690,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Hähnchen, Gemüse, Kimchi, Teriyaki, Omelett, Ei, Salat, Reis",
+        "sourceId": "011f6540-d949-441f-b360-690063870966"
+      },
+      {
+        "id": "8-4",
+        "name": "47. Tuna Teriyaki Don",
+        "price": 1890,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Thunfisch, Gemüse, Kimchi, Teriyaki, Omelett, Ei, Salat, Reis",
+        "sourceId": "1fbdb088-0387-42e8-9168-dcfbddc7bcb8"
+      },
+      {
+        "id": "8-5",
+        "name": "48. Karaage Donburi (H,J)",
+        "price": 1690,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Hähnchen, Honigsauce, Salat, Kimchi, Ei, Sesam, Reis",
+        "sourceId": "6b6103d4-19a4-4bb7-b984-ae26f774ed53"
+      }
+    ]
+  },
+  {
+    "id": "gruppe-9",
+    "name": "Reisgerichte",
+    "items": [
+      {
+        "id": "9-1",
+        "name": "49. Rotem Curry",
+        "price": 1490,
+        "variants": [
+          {
+            "name": "A. Tofu",
+            "price": 1490
+          },
+          {
+            "name": "B. Hühnerfleisch",
+            "price": 1490
+          },
+          {
+            "name": "C. Rindfleisch",
+            "price": 1590
+          },
+          {
+            "name": "D. Garnelen",
+            "price": 1790
+          },
+          {
+            "name": "E. Knusprige Hähnchenbrust",
+            "price": 1590
+          },
+          {
+            "name": "F. Knusprige Ente Kross",
+            "price": 1790
+          },
+          {
+            "name": "G. Knusprige Hähnchenkeule",
+            "price": 1590
+          },
+          {
+            "name": "H. Gegrillte Hähnchenkeule",
+            "price": 1590
+          },
+          {
+            "name": "I. Gegrillte Hähnchenbrust",
+            "price": 1590
+          },
+          {
+            "name": "J. Gegrillter Lachs",
+            "price": 1790
+          },
+          {
+            "name": "K. Tempura (4 Stk.)",
+            "price": 1790
+          },
+          {
+            "name": "L. Karaage-Huhn",
+            "price": 1590
+          }
+        ],
+        "available": true,
+        "notes": true,
+        "details": "Gemüse, Kokosmilch, Curry, Reis, Salat",
+        "sourceId": "502e501a-39c5-4f91-814f-a99ed514e982"
+      },
+      {
+        "id": "9-2",
+        "name": "50. Peanut",
+        "price": 1490,
+        "variants": [
+          {
+            "name": "A. Tofu",
+            "price": 1490
+          },
+          {
+            "name": "B. Hühnerfleisch",
+            "price": 1490
+          },
+          {
+            "name": "C. Rindfleisch",
+            "price": 1590
+          },
+          {
+            "name": "D. Garnelen",
+            "price": 1790
+          },
+          {
+            "name": "E. Knusprige Hähnchenbrust",
+            "price": 1590
+          },
+          {
+            "name": "F. Knusprige Ente Kross",
+            "price": 1790
+          },
+          {
+            "name": "G. Knusprige Hähnchenkeule",
+            "price": 1590
+          },
+          {
+            "name": "H. Gegrillte Hähnchenkeule",
+            "price": 1590
+          },
+          {
+            "name": "I. Gegrillte Hähnchenbrust",
+            "price": 1590
+          },
+          {
+            "name": "J. Gegrillter Lachs",
+            "price": 1790
+          },
+          {
+            "name": "K. Tempura (4 Stk.)",
+            "price": 1790
+          },
+          {
+            "name": "L. Karaage-Huhn",
+            "price": 1590
+          }
+        ],
+        "available": true,
+        "notes": true,
+        "details": "Erdnüsse, Curry, Gemüse, Reis, Salat",
+        "sourceId": "3d9b49cd-dd7b-4ab0-9990-8bddc658c816"
+      },
+      {
+        "id": "9-3",
+        "name": "51. Mein Wok",
+        "price": 1490,
+        "variants": [
+          {
+            "name": "A. Tofu",
+            "price": 1490
+          },
+          {
+            "name": "B. Hühnerfleisch",
+            "price": 1490
+          },
+          {
+            "name": "C. Rindfleisch",
+            "price": 1590
+          },
+          {
+            "name": "D. Garnelen",
+            "price": 1790
+          },
+          {
+            "name": "E. Knusprige Hähnchenbrust",
+            "price": 1590
+          },
+          {
+            "name": "F. Knusprige Ente Kross",
+            "price": 1790
+          },
+          {
+            "name": "G. Knusprige Hähnchenkeule",
+            "price": 1590
+          },
+          {
+            "name": "H. Gegrillte Hähnchenkeule",
+            "price": 1590
+          },
+          {
+            "name": "I. Gegrillte Hähnchenbrust",
+            "price": 1590
+          },
+          {
+            "name": "J. Gegrillter Lachs",
+            "price": 1790
+          },
+          {
+            "name": "K. Tempura (4 Stk.)",
+            "price": 1790
+          },
+          {
+            "name": "L. Karaage-Huhn",
+            "price": 1590
+          }
+        ],
+        "available": true,
+        "notes": true,
+        "details": "Gemüse, Zitronengras, Reis, Salat, Sesam, Koriander",
+        "sourceId": "fadd18a6-4f9f-4a12-beec-01cf85d34eb5"
+      },
+      {
+        "id": "9-4",
+        "name": "52. Curry Basil (scharf)",
+        "price": 1490,
+        "variants": [
+          {
+            "name": "A. Tofu",
+            "price": 1490
+          },
+          {
+            "name": "B. Hühnerfleisch",
+            "price": 1490
+          },
+          {
+            "name": "C. Rindfleisch",
+            "price": 1590
+          },
+          {
+            "name": "D. Garnelen",
+            "price": 1790
+          },
+          {
+            "name": "E. Knusprige Hähnchenbrust",
+            "price": 1590
+          },
+          {
+            "name": "F. Knusprige Ente Kross",
+            "price": 1790
+          },
+          {
+            "name": "G. Knusprige Hähnchenkeule",
+            "price": 1590
+          },
+          {
+            "name": "H. Gegrillte Hähnchenkeule",
+            "price": 1590
+          },
+          {
+            "name": "I. Gegrillte Hähnchenbrust",
+            "price": 1590
+          },
+          {
+            "name": "J. Gegrillter Lachs",
+            "price": 1790
+          },
+          {
+            "name": "K. Tempura (4 Stk.)",
+            "price": 1790
+          },
+          {
+            "name": "L. Karaage-Huhn",
+            "price": 1590
+          }
+        ],
+        "available": true,
+        "notes": true,
+        "details": "Gemüse, Basilikum, Chili, Reis, Salat, Sesam, Koriander",
+        "sourceId": "616682e7-0789-4348-9020-0875339bedb6"
+      },
+      {
+        "id": "9-5",
+        "name": "53. Com Rang",
+        "price": 1490,
+        "variants": [
+          {
+            "name": "A. Tofu",
+            "price": 1490
+          },
+          {
+            "name": "B. Hühnerfleisch",
+            "price": 1490
+          },
+          {
+            "name": "C. Rindfleisch",
+            "price": 1590
+          },
+          {
+            "name": "D. Garnelen",
+            "price": 1790
+          },
+          {
+            "name": "E. Knusprige Hähnchenbrust",
+            "price": 1590
+          },
+          {
+            "name": "F. Knusprige Ente Kross",
+            "price": 1790
+          },
+          {
+            "name": "G. Knusprige Hähnchenkeule",
+            "price": 1590
+          },
+          {
+            "name": "H. Gegrillte Hähnchenkeule",
+            "price": 1590
+          },
+          {
+            "name": "I. Gegrillte Hähnchenbrust",
+            "price": 1590
+          },
+          {
+            "name": "J. Gegrillter Lachs",
+            "price": 1790
+          },
+          {
+            "name": "K. Tempura (4 Stk.)",
+            "price": 1790
+          },
+          {
+            "name": "L. Karaage-Huhn",
+            "price": 1590
+          }
+        ],
+        "available": true,
+        "notes": true,
+        "details": "Gebratener Eierreis mit Zutat nach Wahl.",
+        "sourceId": "47495c1c-e79f-4acd-8428-002e23f23711"
+      },
+      {
+        "id": "9-6",
+        "name": "54. Tamarin Lover",
+        "price": 1490,
+        "variants": [
+          {
+            "name": "A. Tofu",
+            "price": 1490
+          },
+          {
+            "name": "B. Hühnerfleisch",
+            "price": 1490
+          },
+          {
+            "name": "C. Rindfleisch",
+            "price": 1590
+          },
+          {
+            "name": "D. Garnelen",
+            "price": 1790
+          },
+          {
+            "name": "E. Knusprige Hähnchenbrust",
+            "price": 1590
+          },
+          {
+            "name": "F. Knusprige Ente Kross",
+            "price": 1790
+          },
+          {
+            "name": "G. Knusprige Hähnchenkeule",
+            "price": 1590
+          },
+          {
+            "name": "H. Gegrillte Hähnchenkeule",
+            "price": 1590
+          },
+          {
+            "name": "I. Gegrillte Hähnchenbrust",
+            "price": 1590
+          },
+          {
+            "name": "J. Gegrillter Lachs",
+            "price": 1790
+          },
+          {
+            "name": "K. Tempura (4 Stk.)",
+            "price": 1790
+          },
+          {
+            "name": "L. Karaage-Huhn",
+            "price": 1590
+          }
+        ],
+        "available": true,
+        "notes": true,
+        "details": "Tamarinde, Ingwer, Reis, Salat, Sesam, Koriander",
+        "sourceId": "dcd65286-d3de-4f1a-a3cd-61f3524fe918"
+      }
+    ]
+  },
+  {
+    "id": "gruppe-10",
+    "name": "Gebratene Nudeln",
+    "items": [
+      {
+        "id": "10-1",
+        "name": "55. Pho Xao",
+        "price": 1490,
+        "variants": [
+          {
+            "name": "A. Tofu",
+            "price": 1490
+          },
+          {
+            "name": "B. Hühnerfleisch",
+            "price": 1490
+          },
+          {
+            "name": "C. Rindfleisch",
+            "price": 1590
+          },
+          {
+            "name": "D. Garnelen",
+            "price": 1790
+          },
+          {
+            "name": "E. Knusprige Hähnchenbrust",
+            "price": 1590
+          },
+          {
+            "name": "F. Knusprige Ente Kross",
+            "price": 1790
+          },
+          {
+            "name": "G. Knusprige Hähnchenkeule",
+            "price": 1590
+          },
+          {
+            "name": "H. Gegrillte Hähnchenkeule",
+            "price": 1590
+          },
+          {
+            "name": "I. Gegrillte Hähnchenbrust",
+            "price": 1590
+          },
+          {
+            "name": "J. Gegrillter Lachs",
+            "price": 1790
+          },
+          {
+            "name": "T. Tempura (4 Stk.)",
+            "price": 1790
+          }
+        ],
+        "available": true,
+        "notes": true,
+        "details": "Reisnudeln, Gemüse, Erdnüsse",
+        "sourceId": "f524990e-3b32-4907-88f9-4e1d69836512"
+      },
+      {
+        "id": "10-2",
+        "name": "56. Pad Thai",
+        "price": 1490,
+        "variants": [
+          {
+            "name": "A. Tofu",
+            "price": 1490
+          },
+          {
+            "name": "B. Hühnerfleisch",
+            "price": 1490
+          },
+          {
+            "name": "C. Rindfleisch",
+            "price": 1590
+          },
+          {
+            "name": "D. Garnelen",
+            "price": 1790
+          },
+          {
+            "name": "E. Knusprige Hähnchenbrust",
+            "price": 1590
+          },
+          {
+            "name": "F. Knusprige Ente Kross",
+            "price": 1790
+          },
+          {
+            "name": "G. Knusprige Hähnchenkeule",
+            "price": 1490
+          },
+          {
+            "name": "H. Gegrillte Hähnchenkeule",
+            "price": 1590
+          },
+          {
+            "name": "I. Gegrillte Hähnchenbrust",
+            "price": 1590
+          },
+          {
+            "name": "J. Gegrillter Lachs",
+            "price": 1790
+          },
+          {
+            "name": "K. Tempura (4 Stk.)",
+            "price": 1790
+          },
+          {
+            "name": "L. Karaage-Huhn",
+            "price": 1590
+          }
+        ],
+        "available": true,
+        "notes": true,
+        "details": "Gebratene Reisbandnudeln mit Ei, Sojasprossen, Erdnüssen, Frühlingszwiebeln und Tamarindensauce.",
+        "sourceId": "40a78445-4a55-4d40-a3b6-4a8a4b4e4fac"
+      },
+      {
+        "id": "10-3",
+        "name": "57. Udon Xao",
+        "price": 1490,
+        "variants": [
+          {
+            "name": "A. Tofu",
+            "price": 1490
+          },
+          {
+            "name": "B. Hühnerfleisch",
+            "price": 1490
+          },
+          {
+            "name": "C. Rindfleisch",
+            "price": 1590
+          },
+          {
+            "name": "D. Garnelen",
+            "price": 1790
+          },
+          {
+            "name": "E. Knusprige Hähnchenbrust",
+            "price": 1590
+          },
+          {
+            "name": "F. Knusprige Ente Kross",
+            "price": 1790
+          },
+          {
+            "name": "G. Knusprige Hähnchenkeule",
+            "price": 1590
+          },
+          {
+            "name": "H. Gegrillte Hähnchenkeule",
+            "price": 1590
+          },
+          {
+            "name": "I. Gegrillte Hähnchenbrust",
+            "price": 1590
+          },
+          {
+            "name": "J. Gegrillter Lachs",
+            "price": 1790
+          },
+          {
+            "name": "K. Tempura (4 Stk.)",
+            "price": 1790
+          },
+          {
+            "name": "L. Karaage-Huhn",
+            "price": 1590
+          }
+        ],
+        "available": true,
+        "notes": true,
+        "details": "Udonnudeln, Gemüse",
+        "sourceId": "1f7748e1-4874-442f-9293-a36f1b89ed8f"
+      },
+      {
+        "id": "10-4",
+        "name": "58. Mien Xao",
+        "price": 1490,
+        "variants": [
+          {
+            "name": "A. Tofu",
+            "price": 1490
+          },
+          {
+            "name": "B. Hühnerfleisch",
+            "price": 1490
+          },
+          {
+            "name": "C. Rindfleisch",
+            "price": 1590
+          },
+          {
+            "name": "D. Garnelen",
+            "price": 1790
+          },
+          {
+            "name": "E. Knusprige Hähnchenbrust",
+            "price": 1590
+          },
+          {
+            "name": "F. Knusprige Ente Kross",
+            "price": 1790
+          },
+          {
+            "name": "G. Knusprige Hähnchenkeule",
+            "price": 1590
+          },
+          {
+            "name": "H. Gegrillte Hähnchenkeule",
+            "price": 1590
+          },
+          {
+            "name": "I. Gegrillte Hähnchenbrust",
+            "price": 1590
+          },
+          {
+            "name": "J. Gegrillter Lachs",
+            "price": 1790
+          },
+          {
+            "name": "K. Tempura (4 Stk.)",
+            "price": 1790
+          },
+          {
+            "name": "L. Karaage-Huhn",
+            "price": 1590
+          }
+        ],
+        "available": true,
+        "notes": true,
+        "details": "Glasnudeln, Gemüse, Erdnüsse, Röstzwiebeln",
+        "sourceId": "859558ee-7e58-4ddc-9441-f5918d9cbfcf"
+      }
+    ]
+  },
+  {
+    "id": "gruppe-11",
+    "name": "Spezial-Gerichte",
+    "items": [
+      {
+        "id": "11-1",
+        "name": "59. Onkel Le",
+        "price": 1990,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Rindfleisch, Garnelen, Tofu, Gemüse, Salat, Reis",
+        "sourceId": "62a691db-eca7-4b9c-8cef-d690b5049fa4"
+      },
+      {
+        "id": "11-2",
+        "name": "60. Sai Gon Steak",
+        "price": 1990,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Rindfleisch, Pfeffersauce, Gemüse, Reis",
+        "sourceId": "b29e6185-ecb1-40aa-b450-f3f2f5984b60"
+      },
+      {
+        "id": "11-3",
+        "name": "61. Tom Ca Hoi Sot",
+        "price": 1990,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Garnelen, Salat, Avocado, Tomaten, Reis",
+        "sourceId": "d39582c4-d54f-47f6-9c53-b9d4b93b71d3"
+      },
+      {
+        "id": "11-4",
+        "name": "62. Golden Duck",
+        "price": 1990,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Ente, Orange, Gemüse, Reis",
+        "sourceId": "41683f76-0653-4a60-84b5-f890de6f05a0"
+      },
+      {
+        "id": "11-5",
+        "name": "63. Bibimap",
+        "price": 1890,
+        "variants": [
+          {
+            "name": "A. Tofu",
+            "price": 1890
+          },
+          {
+            "name": "B. Rind",
+            "price": 1990
+          }
+        ],
+        "available": true,
+        "notes": true,
+        "details": "Reis, Möhren, Sprossen, Gurke, Zucchini, Kimchi, Ei",
+        "sourceId": "0dc5aaa9-0196-432e-a27b-d7b56cbe1a1f"
+      },
+      {
+        "id": "11-6",
+        "name": "64. Duck in Love",
+        "price": 1990,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Ente, Gemüse, Salat, Reis",
+        "sourceId": "5f444d77-5b06-4675-8ac5-f75f590b7c4a"
+      },
+      {
+        "id": "11-7",
+        "name": "65. Mekong's Surf N Turf",
+        "price": 2490,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Garnelen, Rindfleisch, Spargel, Kaiserschoten, Pak Choi, Babymais, Möhren, Süßkartoffel",
+        "sourceId": "f5c756be-3200-4f80-b351-937aa8ae497d"
+      },
+      {
+        "id": "11-8",
+        "name": "66. Dragon 'S BBQ",
+        "price": 1990,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Garnelen, BBQ-Sauce, Spargel, Kaiserschoten, Kirschtomaten, Tomaten, Pak Choi, Babymais, Möhren, Süßkartoffel",
+        "sourceId": "23068f49-66ff-47d1-a0e2-9a7b04a6d9da"
+      },
+      {
+        "id": "11-9",
+        "name": "67. Deep Sea",
+        "price": 2590,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Jakobsmuscheln, Garnelen, Gemüse, Chili",
+        "sourceId": "f8423b81-04c9-4256-82ba-0cfba366793e"
+      },
+      {
+        "id": "11-10",
+        "name": "68. SAUMON GRILLÉ",
+        "price": 1990,
+        "variants": [],
+        "available": true,
+        "notes": false,
+        "details": "Lachs, Gemüse, Salat, Reis, Sojasauce",
+        "sourceId": "ad18dc12-5924-4168-bc2f-ccfc0f61db16"
+      }
+    ]
+  },
+  {
+    "id": "gruppe-12",
+    "name": "Sushi Poke Bowl",
+    "items": [
+      {
+        "id": "12-1",
+        "name": "Lachs Bowl",
+        "price": 1790,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Lachs, Salat, Avocado, Seetang, Rettich, Mais, Reis",
+        "sourceId": "f580cb44-03b0-434c-bc54-735263212b9c"
+      },
+      {
+        "id": "12-2",
+        "name": "Tuna Bowl",
+        "price": 1890,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Thunfisch, Salat, Avocado, Seetang, Rettich, Mais, Reis",
+        "sourceId": "911bebe7-dbf6-4fe6-b434-de55ded9d1b1"
+      },
+      {
+        "id": "12-3",
+        "name": "Unagi Bowl",
+        "price": 1890,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Aal, Salat, Avocado, Seetang, Rettich, Mais, Reis",
+        "sourceId": "ca165d33-a114-4929-879b-df86fe23c319"
+      },
+      {
+        "id": "12-4",
+        "name": "Chicken Bowl",
+        "price": 1590,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Hähnchen, Salat, Avocado, Seetang, Rettich, Mais, Reis",
+        "sourceId": "5b7c990f-93b0-424d-b461-33e7e77c855b"
+      },
+      {
+        "id": "12-5",
+        "name": "Tempura Bowl",
+        "price": 1690,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Garnelen, Salat, Avocado, Seetang, Rettich, Mais, Reis",
+        "sourceId": "c53cc168-b2b0-422a-a670-70e901235502"
+      },
+      {
+        "id": "12-6",
+        "name": "Onkel Le Bowl",
+        "price": 1990,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Thunfisch, Lachs, Garnelen, Salat, Avocado, Seetang, Rettich, Mais, Reis",
+        "sourceId": "c4e5eb0d-2d55-435a-8185-7c12bf1d6e9e"
+      }
+    ]
+  },
+  {
+    "id": "gruppe-13",
+    "name": "Sushi Maki (6 Stk.)",
+    "items": [
+      {
+        "id": "13-1",
+        "name": "M1. Sake",
+        "price": 490,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Lachs",
+        "sourceId": "86a925f0-dc2e-4c9a-b99e-ab94e7edba9f"
+      },
+      {
+        "id": "13-2",
+        "name": "M2. Sake Avocado",
+        "price": 550,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Lachs, Avocado",
+        "sourceId": "c267d9fc-54ef-4752-ab06-59114a9fddeb"
+      },
+      {
+        "id": "13-3",
+        "name": "M3. Spicy Sake",
+        "price": 490,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Lachs, Lauch",
+        "sourceId": "71e688ab-81a8-486a-ad77-1f28383905a1"
+      },
+      {
+        "id": "13-4",
+        "name": "M4. Sake Philly",
+        "price": 490,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Lachs, Lauch, Frischkäse",
+        "sourceId": "ac64e282-7377-42b4-ac0c-b64a62c6b5c3"
+      },
+      {
+        "id": "13-5",
+        "name": "M5. Tuna",
+        "price": 550,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Thunfisch",
+        "sourceId": "3af398c3-2e9f-4c1b-bb2f-b5093ab7eb1a"
+      },
+      {
+        "id": "13-6",
+        "name": "M6. Spicy Tuna",
+        "price": 690,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Thunfisch, Lauch",
+        "sourceId": "19714fc0-c9e4-495a-a993-5e821b62ed33"
+      },
+      {
+        "id": "13-7",
+        "name": "M7. Butterfisch",
+        "price": 490,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Butterfisch, Lauch",
+        "sourceId": "3bd11fae-4f89-4e45-9ed0-5b5fef50923f"
+      },
+      {
+        "id": "13-8",
+        "name": "M8. Unagi",
+        "price": 550,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Aal",
+        "sourceId": "41502c35-28a4-4793-919b-d71655a9f5e9"
+      },
+      {
+        "id": "13-9",
+        "name": "M9. Salmon Skin",
+        "price": 450,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Lachshaut",
+        "sourceId": "516d69b9-b7ba-4c2d-8e70-2b6761731468"
+      },
+      {
+        "id": "13-10",
+        "name": "M10. Ebi",
+        "price": 550,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Garnelen",
+        "sourceId": "07971a06-b399-414f-b861-6487845ad500"
+      },
+      {
+        "id": "13-11",
+        "name": "M11. California",
+        "price": 490,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Surimi, Avocado",
+        "sourceId": "f2cb2915-bd6a-44af-b282-ea615639ab50"
+      },
+      {
+        "id": "13-12",
+        "name": "M12. Tamago",
+        "price": 490,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Omelett",
+        "sourceId": "4b66bc07-9b38-4367-a44d-a133550a8b12"
+      }
+    ]
+  },
+  {
+    "id": "gruppe-14",
+    "name": "Sushi Nigiri (1 Stk.)",
+    "items": [
+      {
+        "id": "14-1",
+        "name": "N1. Onkel Le",
+        "price": 350,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Lachs, Avocado",
+        "sourceId": "839a4649-4351-4b8b-8772-2626d001f37c"
+      },
+      {
+        "id": "14-2",
+        "name": "N2. Sake",
+        "price": 290,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Lachs",
+        "sourceId": "97c4fb90-351c-4752-8c3b-c16ff5a981ef"
+      },
+      {
+        "id": "14-3",
+        "name": "N3. Maguro",
+        "price": 320,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Thunfisch",
+        "sourceId": "eb2d28c5-b33f-4d60-a424-8cc5d2b7b68c"
+      },
+      {
+        "id": "14-4",
+        "name": "N4. Tofu",
+        "price": 240,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Tofu",
+        "sourceId": "ea388c93-7bbb-43c8-8aa7-aa4ec98ca7f5"
+      },
+      {
+        "id": "14-5",
+        "name": "N5. Ebi",
+        "price": 290,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Garnelen",
+        "sourceId": "7b010980-b0b3-40bf-aafa-2a3914afedb3"
+      },
+      {
+        "id": "14-6",
+        "name": "N6. Butterfisch",
+        "price": 290,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Butterfisch",
+        "sourceId": "1b6ebefc-5466-442e-9424-6d5421e0eba6"
+      },
+      {
+        "id": "14-7",
+        "name": "N7. Unagi",
+        "price": 320,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Aal",
+        "sourceId": "67bf14e0-03b7-451c-89c2-860b47183a8a"
+      },
+      {
+        "id": "14-8",
+        "name": "N8. Tamago",
+        "price": 270,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Omelett",
+        "sourceId": "e1cbafbf-ae64-48a5-ae42-24ded367db21"
+      },
+      {
+        "id": "14-9",
+        "name": "N9. Avocado",
+        "price": 270,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Avocado",
+        "sourceId": "cee12b44-c33e-4e99-b542-4df0340af094"
+      },
+      {
+        "id": "14-10",
+        "name": "N10. Spargel",
+        "price": 270,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Spargel",
+        "sourceId": "52e5a3b1-8222-421d-98ca-d1a6c333b9a8"
+      }
+    ]
+  },
+  {
+    "id": "gruppe-15",
+    "name": "Sushi Vegetarische Maki (6 Stk.)",
+    "items": [
+      {
+        "id": "15-1",
+        "name": "VM1. Inari",
+        "price": 430,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Tofu, Sesam",
+        "sourceId": "591b204f-ec14-4d72-9797-55ce207031c6"
+      },
+      {
+        "id": "15-2",
+        "name": "VM2. Kampyo",
+        "price": 430,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Kürbis",
+        "sourceId": "b6a3c1de-8473-4bdf-ac32-48e39f224000"
+      },
+      {
+        "id": "15-3",
+        "name": "VM3. Rucola Cheese",
+        "price": 450,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Rucola, Frischkäse, Sesam",
+        "sourceId": "790d00d7-abdd-4049-992b-940ed5e63f8f"
+      },
+      {
+        "id": "15-4",
+        "name": "VM4. Avocado",
+        "price": 450,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Avocado",
+        "sourceId": "a43559e4-e91a-4449-b8e4-051007ecade4"
+      },
+      {
+        "id": "15-5",
+        "name": "VM5. Oshinko",
+        "price": 550,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Rettich",
+        "sourceId": "54bf7890-da69-4bd9-8edf-c92e4e25a46b"
+      },
+      {
+        "id": "15-6",
+        "name": "VM6. Tofu",
+        "price": 430,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Tofu",
+        "sourceId": "788e966b-4fdd-4d56-ae0d-6b339d600f55"
+      },
+      {
+        "id": "15-7",
+        "name": "VM7. Kappa",
+        "price": 450,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Gurke, Frischkäse, Sesam",
+        "sourceId": "b7dc8b77-69db-47c3-9997-049edcef1599"
+      },
+      {
+        "id": "15-8",
+        "name": "VM8. Spargel",
+        "price": 430,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Spargel, Mayonnaise",
+        "sourceId": "03601fd3-c1fb-4eb9-848a-b4db232b4d43"
+      },
+      {
+        "id": "15-9",
+        "name": "VM9. Mango",
+        "price": 430,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Mango",
+        "sourceId": "dfc6be44-e851-43f6-87a9-4854e5018061"
+      },
+      {
+        "id": "15-10",
+        "name": "VM10. Shiitake",
+        "price": 430,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Shiitake",
+        "sourceId": "c4e37a01-a056-40d3-8356-332bc3c6da4d"
+      }
+    ]
+  },
+  {
+    "id": "gruppe-16",
+    "name": "Sushi Sashimi (6 Stk.)",
+    "items": [
+      {
+        "id": "16-1",
+        "name": "S1. Sake",
+        "price": 1290,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Lachs, Reis, Salat",
+        "sourceId": "3bca6769-b2d8-4f9b-b2e2-b884e406151b"
+      },
+      {
+        "id": "16-2",
+        "name": "S2. Maguro",
+        "price": 1590,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Thunfisch, Reis",
+        "sourceId": "ed9a4971-aac4-40a2-8079-c1dfb7374b7c"
+      },
+      {
+        "id": "16-3",
+        "name": "S3. Maguro & Sake",
+        "price": 1590,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Lachs, Thunfisch, Reis",
+        "sourceId": "3d0361a3-dc7d-4c1c-ba8c-473c0af084dd"
+      },
+      {
+        "id": "16-4",
+        "name": "S4. Sashimi Mix",
+        "price": 2890,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Auswahl an Fisch und Meeresfrüchten.",
+        "sourceId": "e9f881ef-729e-4112-b651-da069c61b24d"
+      }
+    ]
+  },
+  {
+    "id": "gruppe-17",
+    "name": "Sushi Tempura Hot Rolls (6 Stk.)",
+    "items": [
+      {
+        "id": "17-1",
+        "name": "T1. Onkel Le",
+        "price": 890,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Lachs, Avocado, Sesam, Frischkäse",
+        "sourceId": "1166ec90-b786-4b1a-92fb-55e30e555d11"
+      },
+      {
+        "id": "17-2",
+        "name": "T2. Tuna",
+        "price": 990,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Thunfisch, Avocado, Sesam, Gurke, Frischkäse",
+        "sourceId": "9c3576a0-b440-42d0-ac57-7aeb97a37ce4"
+      },
+      {
+        "id": "17-3",
+        "name": "T3. Ebi",
+        "price": 890,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Garnelen, Avocado, Sesam, Frischkäse",
+        "sourceId": "0120a062-0381-44d9-9546-abbe5718cb6e"
+      },
+      {
+        "id": "17-4",
+        "name": "T4. Buddha",
+        "price": 790,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Paprika, Avocado, Gurke, Kürbis",
+        "sourceId": "36a0c201-f4f8-447b-89ba-d9d870f17653"
+      },
+      {
+        "id": "17-5",
+        "name": "T5. Salmon Skin",
+        "price": 790,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Lachshaut, Avocado, Gurke, Frischkäse",
+        "sourceId": "401d96a0-4abb-47e4-a9aa-ec65478199da"
+      },
+      {
+        "id": "17-6",
+        "name": "T6. Tofu",
+        "price": 890,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Tofu, Gurke, Avocado",
+        "sourceId": "58aa2998-e0eb-4ded-ac09-5f3be9b68f8a"
+      }
+    ]
+  },
+  {
+    "id": "gruppe-18",
+    "name": "Sushi Mini Maki Tempura (8 Stk.)",
+    "items": [
+      {
+        "id": "18-1",
+        "name": "MT1. Sake",
+        "price": 550,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Lachs",
+        "sourceId": "fc0bc7c5-fca4-4a3f-b793-b391d08cb276"
+      },
+      {
+        "id": "18-2",
+        "name": "MT2. Tuna",
+        "price": 590,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Thunfisch",
+        "sourceId": "5240c3ec-a58a-4290-b59f-2a3fe1c46d7d"
+      },
+      {
+        "id": "18-3",
+        "name": "MT3. Butterfisch",
+        "price": 520,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Butterfisch, Lauch",
+        "sourceId": "286df8f4-3b3e-4305-95ed-55560d8c3a7b"
+      },
+      {
+        "id": "18-4",
+        "name": "MT4. Avocado",
+        "price": 490,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Avocado",
+        "sourceId": "9be7443e-3c96-4eed-9338-b49d42e6bf39"
+      },
+      {
+        "id": "18-5",
+        "name": "MT5. Kappa",
+        "price": 490,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Gurke",
+        "sourceId": "22036015-de76-4c19-944f-391f03e5899c"
+      },
+      {
+        "id": "18-6",
+        "name": "MT6. Surimi",
+        "price": 550,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Krebsfleisch",
+        "sourceId": "713ab73b-8841-4536-a1bb-ea01993cdbad"
+      },
+      {
+        "id": "18-7",
+        "name": "MT7. Unagi",
+        "price": 590,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Aal",
+        "sourceId": "acaa0ac7-bef9-4082-a635-6dbfe2c76778"
+      },
+      {
+        "id": "18-8",
+        "name": "MT8. Ebi",
+        "price": 590,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Garnelen, Avocado",
+        "sourceId": "a88997a8-3bc2-48e1-aa1d-5e9ade5e2e22"
+      },
+      {
+        "id": "18-9",
+        "name": "MT9. Tofu",
+        "price": 550,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Tofu",
+        "sourceId": "4a098193-46e5-4f06-9f32-c7c5b69b430e"
+      }
+    ]
+  },
+  {
+    "id": "gruppe-19",
+    "name": "Sushi Inside Out (8 Stk.)",
+    "items": [
+      {
+        "id": "19-1",
+        "name": "I.O 1 California Inside Out",
+        "price": 750,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Surimi, Avocado, Masago, Sesam",
+        "sourceId": "b67c35bc-9d9f-412a-8e7a-725fb1446d10"
+      },
+      {
+        "id": "19-2",
+        "name": "I.O 2 Sake Rucola Inside Out",
+        "price": 750,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Surimi, Avocado, Masago, Sesam",
+        "sourceId": "ba7af70b-5739-4172-8230-01c0d4ba477f"
+      },
+      {
+        "id": "19-3",
+        "name": "I.O 3 Ebi Tempura Inside Out",
+        "price": 890,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Garnelen, Sesam, Frischkäse, Avocado",
+        "sourceId": "ce24a2f8-2b54-4d1c-9059-d742e927b6e8"
+      },
+      {
+        "id": "19-4",
+        "name": "I.O 4 Alaska Inside Out",
+        "price": 750,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Lachs, Avocado, Masago, Frischkäse, Sesam",
+        "sourceId": "afb7214b-e08c-47c3-bec4-ec3dfe5f1f4c"
+      },
+      {
+        "id": "19-5",
+        "name": "I.O 5 Tuna Insie Out",
+        "price": 890,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Thunfisch, Gurke, Masago",
+        "sourceId": "168dfd1a-3cc2-4ac9-945d-b761536b000e"
+      },
+      {
+        "id": "19-6",
+        "name": "I.O 6 Spicy Tuna Inside Out",
+        "price": 750,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Thunfisch, Mayonnaise, Lauch, Gurke, Masago",
+        "sourceId": "559b6594-bbe8-42c9-bd66-5e84348c373e"
+      },
+      {
+        "id": "19-7",
+        "name": "I.O 7 Butterfisch Inside Out",
+        "price": 750,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Butterfisch, Lauch, Masago, Avocado",
+        "sourceId": "fccffaeb-967a-4756-899b-b6375f09167f"
+      },
+      {
+        "id": "19-8",
+        "name": "I.O 8 Ebi Inside Out",
+        "price": 890,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Garnelen, Gurke, Masago, Sesam",
+        "sourceId": "b2f9702e-a420-4a0e-a82b-50aa3d9fedfa"
+      },
+      {
+        "id": "19-9",
+        "name": "I.O 9 Avocado Kappa Inside Out",
+        "price": 690,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Avocado, Gurke, Sesam",
+        "sourceId": "2874f890-216e-4511-851d-ba92feed68e6"
+      },
+      {
+        "id": "19-10",
+        "name": "I.O 10 Salmon Skin Inside Out",
+        "price": 690,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Lachshaut, Gurke, Frischkäse, Sesam",
+        "sourceId": "e84232a8-113a-4e7e-b242-430bdaefd653"
+      },
+      {
+        "id": "19-11",
+        "name": "I.O 11 Rucola Inside Out",
+        "price": 690,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Rucola, Rettich, Frischkäse, Sesam",
+        "sourceId": "c321572b-bd98-4047-8d0a-e36d69a6b7f2"
+      },
+      {
+        "id": "19-12",
+        "name": "I.O 12 Veggie Roll Inside Out",
+        "price": 690,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Avocado, Gurke, Kürbis, Sesam",
+        "sourceId": "1f7363f1-ea72-4a8f-9646-e5cd0fc6d3a5"
+      },
+      {
+        "id": "19-13",
+        "name": "I.O 13 Buddha Inside Out",
+        "price": 690,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Rettich, Shiitake, Kürbis, Frischkäse",
+        "sourceId": "82696052-2f58-4a8a-a018-24abedce145d"
+      },
+      {
+        "id": "19-14",
+        "name": "I.O 14 Spargel Inside Out",
+        "price": 690,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Spargel, Rettich, Frischkäse, Sesam",
+        "sourceId": "4affb7ca-c709-4bac-8f7e-5c495049e6c2"
+      },
+      {
+        "id": "19-15",
+        "name": "I.O 15 Mango Inside Out",
+        "price": 690,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Mango, Gurke, Frischkäse, Sesam",
+        "sourceId": "729f6468-6daa-4eae-b080-87be866f164d"
+      }
+    ]
+  },
+  {
+    "id": "gruppe-20",
+    "name": "Sushi Specials",
+    "items": [
+      {
+        "id": "20-1",
+        "name": "Salmon Special",
+        "price": 700,
+        "variants": [
+          {
+            "name": "4 Stück",
+            "price": 700
+          },
+          {
+            "name": "8 Stück",
+            "price": 1300
+          }
+        ],
+        "available": true,
+        "notes": true,
+        "details": "Lachs, Avocado, Frischkäse, Sesam",
+        "sourceId": "50b6fc2a-7cfd-4c71-a56f-c16cd10d1fd6"
+      },
+      {
+        "id": "20-2",
+        "name": "Avocado Special",
+        "price": 590,
+        "variants": [
+          {
+            "name": "4 Stück",
+            "price": 590
+          },
+          {
+            "name": "8 Stück",
+            "price": 1000
+          }
+        ],
+        "available": true,
+        "notes": true,
+        "details": "Avocado, Gurke, Frischkäse, Sesam",
+        "sourceId": "7298cba0-9fd5-4577-9feb-761878e24c0e"
+      },
+      {
+        "id": "20-3",
+        "name": "Salmon Tuna",
+        "price": 700,
+        "variants": [
+          {
+            "name": "4 Stück",
+            "price": 700
+          },
+          {
+            "name": "8 Stück",
+            "price": 1300
+          }
+        ],
+        "available": true,
+        "notes": true,
+        "details": "Surimi, Avocado, Frischkäse, Lachs, Thunfisch, Sesam",
+        "sourceId": "0633e63a-4b8d-426e-9966-ed3513b23b0a"
+      },
+      {
+        "id": "20-4",
+        "name": "Salmon Prawn",
+        "price": 700,
+        "variants": [
+          {
+            "name": "4 Stück",
+            "price": 700
+          },
+          {
+            "name": "8 Stück",
+            "price": 1300
+          }
+        ],
+        "available": true,
+        "notes": true,
+        "details": "Garnelen, Avocado, Frischkäse, Lachs, Sesam",
+        "sourceId": "44e63a04-cf91-4ef3-9b45-8005842f46cc"
+      },
+      {
+        "id": "20-5",
+        "name": "Veggie Rolls",
+        "price": 450,
+        "variants": [
+          {
+            "name": "4 Stück",
+            "price": 450
+          },
+          {
+            "name": "8 Stück",
+            "price": 800
+          }
+        ],
+        "available": true,
+        "notes": true,
+        "details": "Frühlingszwiebeln, Paprika, Avocado, Gurke, Sesam",
+        "sourceId": "36259f4a-afc9-4bbc-b02c-abd75c945a95"
+      },
+      {
+        "id": "20-6",
+        "name": "Unagi Rolls",
+        "price": 700,
+        "variants": [
+          {
+            "name": "4 Stück",
+            "price": 700
+          },
+          {
+            "name": "8 Stück",
+            "price": 1300
+          }
+        ],
+        "available": true,
+        "notes": true,
+        "details": "Thunfisch, Gurke, Mayonnaise, Aal, Sesam",
+        "sourceId": "cde04787-49b3-41ef-9c46-691bf9fd19f5"
+      }
+    ]
+  },
+  {
+    "id": "gruppe-21",
+    "name": "Sushi Sets",
+    "items": [
+      {
+        "id": "21-1",
+        "name": "Veggie Set 1",
+        "price": 1290,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "6 × Avocado Maki · 6 × Kappa Maki · 6 × Oshinko Maki",
+        "sourceId": "bc4bb4e6-f840-4c5f-b264-bcef6f0d2ae2"
+      },
+      {
+        "id": "21-2",
+        "name": "Veggie Set 2",
+        "price": 1590,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "6 × Avocado Maki · 6 × Kappa Maki · 6 × Buda Veggie Rolls · 2 × Avocado Nigiri · 1 × Oshinko Nigiri",
+        "sourceId": "26c0ee61-7ae3-4b37-810c-1358f4c2e624"
+      },
+      {
+        "id": "21-3",
+        "name": "Hanako Set",
+        "price": 2190,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "8 × Spicy Tuna I.O · 3 × Avocado Maki · 3 × Sake Maki · 1 × Onkel Le Nigiri · 1 × Sake Nigiri · 4 × Salmon Special",
+        "sourceId": "d5e99fee-04e8-40e9-8f6a-1722fe9ad10d"
+      },
+      {
+        "id": "21-4",
+        "name": "Seika Set",
+        "price": 1890,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "8 × Alaska I.O · 6 × Sake Maki · 3 × Sake Nigiri",
+        "sourceId": "3b6ebc94-d311-4be7-91f8-bec71eb2c570"
+      },
+      {
+        "id": "21-5",
+        "name": "Set For One",
+        "price": 1990,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "1 × Sake Nigiri · 3 × Sake Maki · 3 × Avocado Maki · 1 × Maguro Nigiri · 1 × Avocado Nigiri · 4 × Alaska I.O · 4 × Salmon Special",
+        "sourceId": "6395c7fb-bf8b-4e1d-a982-7668192da28e"
+      },
+      {
+        "id": "21-6",
+        "name": "Tanami Set",
+        "price": 2590,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "6 × Onkel Le Tempura · 3 × Sake Maki · 3 × Avocado Maki · 4 × California I.O · 2 × Onkel Le Nigiri",
+        "sourceId": "bf6ed21e-b4d4-4728-839a-1c8b4b61f1c5"
+      },
+      {
+        "id": "21-7",
+        "name": "Set For Two",
+        "price": 3390,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "6 × Tuna Roll · 8 × Alaska I.O · 8 × California I.O · 6 × Avocado Maki · 6 × Sake Maki · 2 × Sake Nigiri · 2 × Maguro Nigiri",
+        "sourceId": "3a9246b1-257a-40fd-9e9a-9519789646fe"
+      },
+      {
+        "id": "21-8",
+        "name": "Veggie Set For Two",
+        "price": 3090,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "6 × Buddha Tempura · 8 × I.O Veggie Roll · 6 × Tofu Maki · 6 × Avocado Maki · 6 × Kappa Maki · 2 × Avocado Nigiri · 2 × Tofu Nigiri · 8 × Veggie Roll Spezial",
+        "sourceId": "e1559116-b75b-46f2-b748-79c110143e02"
+      },
+      {
+        "id": "21-9",
+        "name": "Lachs Set XXL",
+        "price": 3590,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "6 × Onkel Le Tempura · 8 × Salmon Spezial · 4 × Sake Nigiri · 6 × Sake Maki · 8 × Alaska I.O",
+        "sourceId": "f0611960-05a4-46c5-baf5-e9a722ce3d41"
+      },
+      {
+        "id": "21-10",
+        "name": "Mini Roll Tempura Set",
+        "price": 2090,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "8 × Sake mini Roll · 8 × Tuna mini Roll · 8 × Avocado Mini Roll · 8 × Kappa mini Roll",
+        "sourceId": "6049698a-ab3c-49ee-9925-1f144ca7bed7"
+      },
+      {
+        "id": "21-11",
+        "name": "Onkel Le Set 2-3 Personen",
+        "price": 5490,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "6 × Onkel Le Tempura · 4 × Spicy Tuna I.O · 4 × Alaska I.O · 4 × California I.O · 4 × Salmon Special · 8 × Avocado Special · 6 × Avocado Maki · 6 × Sake Maki · 2 × Sake Nigiri · 1 × Maguro Nigiri · 1 × Ebi Nigiri · 2 × Butterfisch Nigiri",
+        "sourceId": "8aa025e3-770e-4d52-8688-ed999e614c98"
+      },
+      {
+        "id": "21-12",
+        "name": "Party Set 3-5 Personen",
+        "price": 12500,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "6 × Onkel Le Tempura · 8 × Tuna I.O · 6 × Buddha Tempura · 8 × Alaska I.O · 8 × California I. O · 6 × Avocado Maki · 6 × Sake Maki · 6 × Tuna Maki · 6 × Salmon-Skin Maki · 6 × Kappa Maki · 2 × Sake Nigiri · 2 × Maguro Nigiri · 2 × Ebi Nigiri · 2 × Butterfisch Nigiri · 4 × Sashimi Lachs · 4 × Maguro · 4 × Butterfisch · 8 × Veggies Roll Specials",
+        "sourceId": "4b386cde-3f31-47d7-8b1e-d5d4451b5bfd"
+      }
+    ]
+  },
+  {
+    "id": "gruppe-22",
+    "name": "Dessert",
+    "items": [
+      {
+        "id": "22-1",
+        "name": "Mochi Eis",
+        "price": 690,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Mochi, Eis",
+        "sourceId": "118a1dd9-226d-47c1-9a66-6bfc97af5807"
+      },
+      {
+        "id": "22-2",
+        "name": "Golden Banane",
+        "price": 490,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Banane, Honig, Sesam",
+        "sourceId": "660019eb-9d1f-4358-a79c-17433134ccb5"
+      },
+      {
+        "id": "22-3",
+        "name": "Gemischtes Eis mit Sahne",
+        "price": 450,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Drei Kugeln mit Sahne. Schokolade, Vanille oder Erdbeere.",
+        "sourceId": "26ab0fb7-936f-4292-b1a2-304ffd075b82"
+      },
+      {
+        "id": "22-4",
+        "name": "Creme Brulee Vanille",
+        "price": 490,
+        "variants": [],
+        "available": true,
+        "notes": true,
+        "details": "Vanillecreme mit Karamellkruste.",
+        "sourceId": "a9b71fc2-a1fb-4c00-b8ae-84236ac478ba"
+      }
+    ]
+  },
+  {
+    "id": "gruppe-23",
+    "name": "Temaki",
+    "items": [
+      {
+        "id": "23-1",
+        "name": "Tuna Kappa",
+        "price": 580,
+        "variants": [],
+        "available": true,
+        "notes": false,
+        "details": "Thunfisch, Gurke",
+        "sourceId": "9add5ea6-bca7-4b5c-9234-560b20dc5fdc"
+      },
+      {
+        "id": "23-2",
+        "name": "Sake Avocado",
+        "price": 580,
+        "variants": [],
+        "available": true,
+        "notes": false,
+        "details": "Lachs, Avocado",
+        "sourceId": "caa42fe3-6b88-4a95-b938-c77cedf3653c"
+      },
+      {
+        "id": "23-3",
+        "name": "Salmonskin",
+        "price": 490,
+        "variants": [],
+        "available": true,
+        "notes": false,
+        "details": "Lachshaut, Gurke",
+        "sourceId": "aed3e595-962a-40bb-8981-0bff274ca275"
+      },
+      {
+        "id": "23-4",
+        "name": "Chicken",
+        "price": 580,
+        "variants": [],
+        "available": true,
+        "notes": false,
+        "details": "Hähnchen, Gurke, Unagi",
+        "sourceId": "f2c7b4e2-80d5-4676-82b5-7c1f889c839d"
+      }
+    ]
+  }
+]

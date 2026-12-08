@@ -1,0 +1,32 @@
+{
+  "contract": "Die deutschsprachige Website bietet eine Speisekarte mit Abholung, eine Tischanfrage und Kontakt. Die Startseite zeigt Restaurant, Standort und beide Hauptaktionen. Formulare erzeugen lokale Referenzen und informieren über die lokale Speicherung.",
+  "targetViewports": ["1440x900", "390x844"],
+  "renderedEvidence": [
+    {
+      "viewport": "1440x900",
+      "artifact": "desktop-home.jpg",
+      "observation": "Startseite mit zweispaltigem Einstiegsbereich, sichtbaren Hauptaktionen und Adressleiste. Bild und selbst gehostete Schriftarten wurden geladen."
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "mobile-home.jpg",
+      "observation": "Startseite mit mobiler Navigation, lesbarer Überschrift, zwei Hauptaktionen und Bild ohne horizontales Scrollen."
+    }
+  ],
+  "accessibility": {
+    "status": "pass",
+    "evidence": "Lighthouse für Kontakt auf Mobilgeräten erreichte 100 in Barrierefreiheit. Per Tastatur wurden sichtbarer Fokus am Sprunglink, Öffnen und Schließen des Mobilmenüs sowie Galerie-Navigation und Fokusrückgabe geprüft. Dialoge und Felder besitzen Beschriftungen. Die CSS-Regel für reduzierte Bewegung unterdrückt Übergänge."
+  },
+  "responsive": {
+    "status": "pass",
+    "evidence": "Startseite bei 320, 390, 621, 768, 801, 1024 und 1440 Pixeln geprüft. Überschrift und Seite blieben innerhalb ihrer vorgesehenen Breite. Die Speisekarte bei 390 Pixeln zeigte die gewählte Kategorie mit 12 Gerichten ohne horizontales Scrollen."
+  },
+  "contentStates": {
+    "loading": { "status": "pass", "evidence": "Während eines verzögerten Abrufs zeigte das Reservierungsformular eine Lademeldung und deaktivierte die Weiter-Schaltfläche." },
+    "empty": { "status": "pass", "evidence": "Ein leerer Warenkorb und eine Suche ohne Treffer zeigten jeweils einen Hinweis und einen benutzbaren Rückweg." },
+    "error": { "status": "pass", "evidence": "Ein simulierter Verbindungsfehler beim Kontaktformular erhielt die Eingaben und erlaubte einen erfolgreichen erneuten Versuch." },
+    "partial": { "status": "pass", "evidence": "Bei einem fehlgeschlagenen Zeitabruf blieb die Startseite mit Speisekarte und Galerie benutzbar. Der Wiederholungslink stellte die Zeitauswahl wieder her." },
+    "success": { "status": "pass", "evidence": "Bestellung, Tischanfrage und Kontakt erzeugten im Browser Referenzen und wurden in der getrennten Prüfdatenbank gespeichert. Die Bestellung enthielt Garnelen-Variante, Preis, Hinweis und Abholtermin." },
+    "permission": { "status": "not-applicable", "reason": "Die öffentliche lokale Oberfläche verlangt weder Anmeldung noch Browserberechtigungen für diese Abläufe." }
+  }
+}

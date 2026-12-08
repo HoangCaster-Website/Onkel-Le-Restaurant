@@ -1,0 +1,283 @@
+/* Native controls for the HTML/CSS edition. The archived page styles supply the layout. */
+[popover]:not(:popover-open) {
+  display: none !important;
+}
+
+.static-menu:popover-open {
+  position: fixed;
+  inset: 0 0 0 auto;
+  display: block;
+  box-sizing: border-box;
+  width: min(390px, 88vw);
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 78px 24px 24px;
+  border: 0;
+  background: #151515;
+  color: #f2f3f4;
+  font: 18px/1.4 Arial, sans-serif;
+}
+
+.static-menu::backdrop {
+  background: #0009;
+}
+
+.static-menu-close {
+  position: absolute;
+  inset: 14px 18px auto auto;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: 32px/1 Arial, sans-serif;
+  cursor: pointer;
+}
+
+.static-menu nav a {
+  display: block;
+  padding: 14px 0;
+  border-bottom: 1px solid #ffffff40;
+  color: inherit;
+  text-decoration: none;
+}
+
+.static-menu nav a[aria-current="page"],
+.static-menu nav a:hover {
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+
+.static-gallery-image {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: #000;
+  cursor: pointer;
+}
+
+.site-dialog.static-panel {
+  position: fixed;
+  inset: 0;
+  max-width: none;
+  max-height: calc(100dvh - 24px);
+}
+
+.site-dialog.static-panel:popover-open {
+  display: block;
+}
+
+body:has(.static-menu:popover-open, .static-panel:popover-open, .static-gallery-overlay:target) {
+  overflow: hidden;
+}
+
+.static-gallery-overlay:not(:target) {
+  display: none;
+}
+
+.static-gallery-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+}
+
+.static-gallery-backdrop {
+  position: absolute;
+  inset: 0;
+  background: #0008;
+}
+
+.static-gallery-overlay .site-dialog {
+  display: flex;
+  flex-direction: column;
+  height: max-content;
+}
+
+.static-gallery-overlay img {
+  aspect-ratio: 4 / 3;
+}
+
+.static-gallery-overlay .dialog-close {
+  display: grid;
+  place-items: center;
+  color: inherit;
+  text-decoration: none;
+}
+
+body:has(.static-gallery-overlay:target) :is(#site-root, [data-hook="consent-banner-root"]) {
+  interactivity: inert;
+}
+
+.static-panel::backdrop {
+  background: #0008;
+}
+
+.static-panel .button {
+  text-decoration: none;
+}
+
+.static-panel .dialog-close {
+  cursor: pointer;
+}
+
+.static-panel .gallery-counter {
+  margin-inline: auto;
+}
+
+.site-dialog:has(.archive-dish-image) .static-panel-content > :not(.archive-dish-image) {
+  margin-inline: 24px;
+}
+
+.static-dish-price {
+  font-weight: 700;
+}
+
+.static-booking-select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  min-height: 38px;
+  box-sizing: border-box;
+  padding: 0 36px 0 12px;
+  border: 1px solid currentColor;
+  color: inherit;
+  background: var(--wst-main-background-color, #fff);
+  font: inherit;
+}
+
+.static-booking-select option {
+  color: #111;
+  background: #fff;
+}
+
+.static-select-shell {
+  position: relative;
+}
+
+[data-hook="date-input"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+}
+
+input[data-hook="date-input"] {
+  color: #333;
+}
+
+.static-country-wrapper {
+  position: relative;
+}
+
+.static-country-select {
+  display: block;
+  max-width: 6em;
+  height: 100%;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.static-country-select option {
+  color: #111;
+  background: #fff;
+}
+
+.static-dismiss input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.static-country-wrapper:focus-within,
+.static-menu :focus-visible,
+.static-dismiss:focus-within,
+.static-gallery-image:focus-visible,
+.static-menu-section > summary:focus-visible,
+.static-category:focus-visible {
+  outline: 2px solid #3871a8;
+  outline-offset: 2px;
+}
+
+.static-dismiss > span:first-child {
+  pointer-events: none;
+}
+
+.static-dismiss {
+  position: relative;
+  cursor: pointer;
+}
+
+[data-hook="consent-banner-root"]:has(.static-dismiss input:checked) {
+  display: none !important;
+}
+
+.static-menu-section[data-hook] {
+  display: block;
+}
+
+.static-menu-section > summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+}
+
+.static-menu-section > summary::-webkit-details-marker {
+  display: none;
+}
+
+.static-menu-section > summary .sSuZjSN {
+  position: relative;
+  padding-inline: 32px;
+}
+
+.static-menu-section > summary .static-section-icon {
+  position: absolute;
+  inset: 50% 0 auto auto;
+  display: grid;
+  translate: 0 -50%;
+}
+
+.static-menu-section:not([open]) > summary .static-section-icon {
+  transform: rotate(180deg);
+}
+
+.static-category {
+  color: inherit;
+  text-decoration: none;
+}
+
+[data-archive-page="online-ordering"] [data-hook="menu-section__root"] {
+  scroll-margin-top: var(--static-anchor-offset, 220px);
+}
+
+.static-map-link {
+  display: grid;
+  place-content: center;
+  gap: .5em;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  padding: 1rem;
+  background: #f2f1ee;
+  color: #202522;
+  font: 16px/1.4 Arial, sans-serif;
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  [data-archive-page="online-ordering"] [data-hook="menu-section__root"] {
+    --static-anchor-offset: 150px;
+  }
+
+  [data-archive-page="online-ordering"] #comp-m6qyo3zp_r_comp-m7x17487 {
+    max-width: calc(100vw - 36px);
+  }
+}
