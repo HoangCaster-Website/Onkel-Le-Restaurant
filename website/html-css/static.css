@@ -1,4 +1,26 @@
 /* Native controls for the HTML/CSS edition. The archived page styles supply the layout. */
+html {
+  background-color: #000;
+  scrollbar-color: #737373 #000;
+}
+
+body {
+  scrollbar-color: auto;
+}
+
+@media (pointer: fine) {
+  @supports not (scrollbar-color: auto) {
+    html::-webkit-scrollbar,
+    html::-webkit-scrollbar-corner {
+      background-color: #000;
+    }
+
+    html::-webkit-scrollbar-thumb {
+      background-color: #737373;
+    }
+  }
+}
+
 [popover]:not(:popover-open) {
   display: none !important;
 }
