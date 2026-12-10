@@ -187,11 +187,9 @@ body:has(.static-gallery-overlay:target) :is(#site-root, [data-hook="consent-ban
 }
 
 .pickup-cart-button {
-  position: fixed;
-  right: max(16px, env(safe-area-inset-right));
-  bottom: max(16px, env(safe-area-inset-bottom));
-  z-index: 10001;
+  flex: none;
   min-height: 44px;
+  margin-inline-start: 8px;
   padding: 8px 16px;
   border: 1px solid #1a63f5;
   border-radius: 0;
@@ -201,12 +199,63 @@ body:has(.static-gallery-overlay:target) :is(#site-root, [data-hook="consent-ban
   cursor: pointer;
 }
 
+#restaurants-orders-navigation-root > div:has(.pickup-cart-button) > :first-child {
+  min-width: 0;
+}
+
 .pickup-cart-announcement {
   position: absolute;
   width: 1px;
   height: 1px;
   overflow: hidden;
   clip-path: inset(50%);
+}
+
+.pickup-card-controls.has-quantity {
+  flex: none;
+  align-items: center;
+  gap: 0;
+  border: 1px solid #1a63f5;
+  color: #76a6ff;
+}
+
+.pickup-card-controls > [hidden] {
+  display: none;
+}
+
+.pickup-card-controls.has-quantity > button {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  min-height: 34px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: 400 20px/1 Arial, sans-serif;
+  cursor: pointer;
+}
+
+.pickup-card-controls.has-quantity > button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -2px;
+}
+
+.pickup-card-controls.has-quantity > button:disabled {
+  opacity: .45;
+  cursor: default;
+}
+
+.pickup-card-controls > span {
+  min-width: 24px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (pointer: coarse) {
+  .pickup-card-controls.has-quantity > button {
+    min-height: 44px;
+  }
 }
 
 .site-dialog .pickup-dish-option {

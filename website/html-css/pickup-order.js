@@ -30,7 +30,9 @@ function restoreCart(dishes) {
 }
 
 function setupOrdering(config, dishes) {
+  const online = canOrderWith(config, dishes);
   const cart = restoreCart(dishes);
+  const cards = new Map();
   const cartButton = document.createElement('button');
   cartButton.type = 'button';
   cartButton.className = 'pickup-cart-button';
@@ -52,10 +54,10 @@ function setupOrdering(config, dishes) {
       <ul class="pickup-cart-items"></ul>
       <p class="pickup-cart-empty" hidden>Ihr Warenkorb ist leer.</p>
       <p class="pickup-cart-total"><span>Zwischensumme</span><strong></strong></p>
-      <p class="pickup-cart-payment">Sie bezahlen bei der Abholung direkt im Restaurant.</p>
+      <p>${online ? 'Sie bezahlen bei der Abholung direkt im Restaurant.' : 'Online-Bestellungen sind derzeit nicht verfügbar. Sie können Ihre Auswahl telefonisch durchgeben.'}</p>
       <p class="pickup-cart-status" role="status"></p>
       <div class="dialog-actions">
-        <button type="button" class="button primary pickup-checkout">Weiter zur Kasse</button>
+        ${online ? '<button type="button" class="button primary pickup-checkout">Weiter zur Kasse</button>' : '<a href="tel:+493033898338" class="button secondary">Anrufen: +49 30 33898338</a>'}
         <a class="button secondary pickup-checkout-link" target="_top" hidden>Wix-Kasse öffnen</a>
       </div>
     </div>`;
@@ -67,7 +69,9 @@ function setupOrdering(config, dishes) {
   const announcement = document.createElement('span');
   announcement.className = 'pickup-cart-announcement';
   announcement.setAttribute('role', 'status');
-  document.body.append(cartButton, dialog, announcement);
+  const navigationRow = document.querySelector('#restaurants-orders-navigation-root > div');
+  navigationRow.append(cartButton);
+  document.body.append(dialog, announcement);
 
   let loadingCheckout = false;
 
@@ -87,11 +91,26 @@ function setupOrdering(config, dishes) {
   }
 
   function renderCart() {
-    const totalItems = [...cart.values()].reduce((count, line) => count + line.quantity, 0);
+    let totalItems = 0;
+    const dishQuantities = new Map();
+    for (const { dish, quantity } of cart.values()) {
+      totalItems += quantity;
+      dishQuantities.set(dish.id, (dishQuantities.get(dish.id) || 0) + quantity);
+    }
+
+    for (const [id, { dish, add, decrease, amount, controls }] of cards) {
+      const quantity = dishQuantities.get(id) || 0;
+      controls.classList.toggle('has-quantity', quantity > 0);
+      decrease.hidden = amount.hidden = !quantity;
+      amount.textContent = quantity;
+      decrease.disabled = loadingCheckout;
+      add.disabled = loadingCheckout || (!dish.variants.length && quantity >= maxQuantity);
+    }
+
     cartButton.textContent = `Warenkorb (${totalItems})`;
     cartButton.hidden = !totalItems;
     dialog.querySelector('.pickup-cart-empty').hidden = Boolean(totalItems);
-    checkoutButton.disabled = loadingCheckout || !totalItems;
+    if (checkoutButton) checkoutButton.disabled = loadingCheckout || !totalItems;
 
     let total = 0;
     const rows = [...cart].map(([key, { dish, variant, quantity }]) => {
@@ -130,26 +149,26 @@ function setupOrdering(config, dishes) {
     dialog.querySelector('.pickup-cart-total strong').textContent = formatPrice(total);
   }
 
-  function addDish(dish, variant) {
+  function changeQuantity(dish, variant, delta) {
     const key = JSON.stringify([dish.id, variant?.name]);
-    const quantity = (cart.get(key)?.quantity || 0) + 1;
+    const quantity = (cart.get(key)?.quantity || 0) + delta;
     if (loadingCheckout) return;
     if (quantity > maxQuantity) {
       announcement.textContent = `Maximal ${maxQuantity} pro Gericht.`;
       return;
     }
-    cart.set(key, { dish, variant, quantity });
+    if (quantity > 0) cart.set(key, { dish, variant, quantity });
+    else cart.delete(key);
     updateCart();
-    announcement.textContent = `${dish.name} im Warenkorb. ${quantity} Stück.`;
+    const name = variant ? `${dish.name} · ${variant.name}` : dish.name;
+    announcement.textContent = quantity > 0 ? `${name} im Warenkorb: ${quantity} Stück.` : `${name} aus dem Warenkorb entfernt.`;
   }
 
   list.addEventListener('click', event => {
     const button = event.target.closest('button[data-cart-key]');
     const line = button && cart.get(button.dataset.cartKey);
     if (!line || loadingCheckout) return;
-    line.quantity += Number(button.dataset.delta);
-    if (!line.quantity) cart.delete(button.dataset.cartKey);
-    updateCart();
+    changeQuantity(line.dish, line.variant, Number(button.dataset.delta));
     const replacement = [...list.querySelectorAll('button')].find(element =>
       element.dataset.cartKey === button.dataset.cartKey && element.dataset.delta === button.dataset.delta);
     (replacement && !replacement.disabled ? replacement : dialog.querySelector('.dialog-close')).focus();
@@ -191,32 +210,55 @@ function setupOrdering(config, dishes) {
     addButton.addEventListener('click', () => {
       const selected = fieldset?.querySelector('input:checked');
       if (dish.variants.length && !selected) return;
-      addDish(dish, selected ? dish.variants[Number(selected.value)] : undefined);
+      changeQuantity(dish, selected ? dish.variants[Number(selected.value)] : undefined, 1);
       panel.hidePopover();
     });
   }
 
-  for (const control of document.querySelectorAll('[data-hook="add-to-cart-control__addButton"][popovertarget]')) {
-    const dish = dishes.get(control.getAttribute('popovertarget').replace(/^gericht-/, ''));
-    if (dish?.available && !dish.variants.length) {
-      control.removeAttribute('aria-haspopup');
-      control.setAttribute('aria-label', `${dish.name} in den Warenkorb legen`);
-    }
-  }
+  for (const add of document.querySelectorAll('[data-hook="add-to-cart-control__addButton"][popovertarget]')) {
+    const dish = dishes.get(add.getAttribute('popovertarget').replace(/^gericht-/, ''));
+    if (!dish?.available) continue;
 
-  document.addEventListener('click', event => {
-    const control = event.target.closest('[data-hook="add-to-cart-control__addButton"][popovertarget]');
-    if (!control) return;
-    const dish = dishes.get(control.getAttribute('popovertarget').replace(/^gericht-/, ''));
-    if (dish?.available && !dish.variants.length) {
-      event.preventDefault();
-      addDish(dish);
+    const controls = add.parentElement;
+    const price = controls.closest('[data-hook="dish-item__root"]').querySelector('[data-hook="dish-item__price"]');
+    if (price) price.textContent = formatPrice(dish.price);
+    const decrease = document.createElement('button');
+    decrease.type = 'button';
+    decrease.textContent = '−';
+    decrease.setAttribute('aria-label', `Weniger: ${dish.name}`);
+    const amount = document.createElement('span');
+    amount.setAttribute('aria-hidden', 'true');
+    controls.classList.add('pickup-card-controls');
+    controls.prepend(decrease, amount);
+    cards.set(dish.id, { dish, add, decrease, amount, controls });
+
+    if (dish.variants.length) {
+      add.setAttribute('aria-label', `Optionen wählen: ${dish.name}`);
+    } else {
+      add.removeAttribute('aria-haspopup');
+      add.setAttribute('aria-label', `Hinzufügen: ${dish.name}`);
+      add.addEventListener('click', event => {
+        event.preventDefault();
+        changeQuantity(dish, undefined, 1);
+      });
     }
-  });
+
+    decrease.addEventListener('click', () => {
+      const lines = [...cart.values()].filter(line => line.dish.id === dish.id);
+      if (lines.length === 1) {
+        changeQuantity(dish, lines[0].variant, -1);
+        if (decrease.hidden) add.focus();
+      } else if (lines.length > 1) {
+        dialog.showPopover();
+        const firstKey = JSON.stringify([dish.id, lines[0].variant?.name]);
+        [...list.querySelectorAll('button[data-delta="-1"]')]
+          .find(button => button.dataset.cartKey === firstKey)?.focus();
+      }
+    });
+  }
 
   const pickup = document.getElementById('abholung-hinweis');
   if (pickup) {
-    pickup.querySelector('p').textContent = 'Abholung im Onkel Le Restaurant, Pappelallee 19, 10437 Berlin. Die Bestellung wird so bald wie möglich für Sie vorbereitet.';
     const viewCart = document.createElement('button');
     viewCart.type = 'button';
     viewCart.className = 'button';
@@ -226,13 +268,21 @@ function setupOrdering(config, dishes) {
       dialog.showPopover();
     });
     pickup.querySelector('.dialog-actions').prepend(viewCart);
-    const pickupTime = document.getElementById('dispatch-time-label');
-    if (pickupTime) pickupTime.textContent = 'Abholzeit: so bald wie möglich';
-    const detailsLink = document.querySelector('#dispatch-time-change-btn span');
-    if (detailsLink) detailsLink.textContent = 'Details';
+    if (online) {
+      pickup.querySelector('p').textContent = 'Abholung im Onkel Le Restaurant, Pappelallee 19, 10437 Berlin. Die Bestellung wird so bald wie möglich für Sie vorbereitet.';
+      const pickupTime = document.getElementById('dispatch-time-label');
+      if (pickupTime) pickupTime.textContent = 'Abholzeit: so bald wie möglich';
+    }
   }
 
-  checkoutButton.addEventListener('click', async () => {
+  if (online) {
+    const description = document.querySelector('[data-hook="header__description"]');
+    const orderingStatus = document.getElementById('pickup-ordering-status');
+    if (description) description.textContent = 'Wählen Sie Ihre Gerichte und bestellen Sie zur Abholung.';
+    if (orderingStatus) orderingStatus.textContent = 'Online-Bestellungen werden angenommen';
+  }
+
+  checkoutButton?.addEventListener('click', async () => {
     if (loadingCheckout || !cart.size) return;
     loadingCheckout = true;
     renderCart();
@@ -263,7 +313,7 @@ function setupOrdering(config, dishes) {
 
   const current = new URL(location.href);
   const orderId = current.searchParams.get('orderId');
-  if (current.searchParams.get('wix-bestellung') === 'fertig' &&
+  if (online && current.searchParams.get('wix-bestellung') === 'fertig' &&
       /^[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i.test(orderId)) {
     cart.clear();
     current.searchParams.delete('wix-bestellung');
@@ -281,12 +331,12 @@ function setupOrdering(config, dishes) {
 }
 
 async function start() {
-  const config = await readJson(new URL('./wix-pickup-config.json', import.meta.url));
-  if (!config.clientId || !config.operationId || !config.menuId) return;
-
-  const sections = await readJson(new URL('../../catalog.json', import.meta.url));
+  const [config, sections] = await Promise.all([
+    readJson(new URL('./wix-pickup-config.json', import.meta.url)).catch(() => null),
+    readJson(new URL('../../catalog.json', import.meta.url)),
+  ]);
   const dishes = new Map(sections.flatMap(section => section.items).map(dish => [dish.id, dish]));
-  if (canOrderWith(config, dishes)) setupOrdering(config, dishes);
+  setupOrdering(config, dishes);
 }
 
-start().catch(error => console.warn('Wix ordering is unavailable:', error.message));
+start().catch(error => console.warn('Cart unavailable:', error.message));
