@@ -72,6 +72,16 @@
   }
 }
 
+@media (orientation: landscape) and (max-height: 500px) and (pointer: coarse) {
+  #comp-kbgakxea-pinned-layer {
+    position: absolute;
+  }
+
+  .static-gallery-image {
+    scroll-margin-top: 12px;
+  }
+}
+
 @media (hover: none) and (pointer: coarse) {
   #comp-m1uj6wuf {
     --scrollbar-width: 0px;
