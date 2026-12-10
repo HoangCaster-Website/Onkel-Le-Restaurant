@@ -398,6 +398,7 @@ body:has(.static-gallery-overlay:target) :is(#site-root, [data-hook="consent-ban
 }
 
 #reservierung-auswahl[hidden],
+.reservation-time-slots[hidden],
 .reservation-details [hidden],
 .reservation-details[hidden] {
   display: none;
@@ -405,6 +406,91 @@ body:has(.static-gallery-overlay:target) :is(#site-root, [data-hook="consent-ban
 
 #reservierung-auswahl {
   scroll-margin-top: 24px;
+}
+
+.reservation-time-slots {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: #c7c7c7;
+  font: 400 16px/1.45 var(--wix-font-Body-M-family, Arial, sans-serif);
+}
+
+.reservation-time-slots legend {
+  margin-bottom: 18px;
+  padding: 0;
+}
+
+.reservation-slot-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.reservation-slot-grid label {
+  position: relative;
+  cursor: pointer;
+}
+
+.reservation-slot-grid input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.reservation-slot-grid span {
+  display: grid;
+  min-height: 42px;
+  place-items: center;
+  box-sizing: border-box;
+  border: 1px solid #767676;
+  font-variant-numeric: tabular-nums;
+}
+
+.reservation-slot-grid label:hover span {
+  background: #151b22;
+}
+
+.reservation-slot-grid input:checked + span {
+  border-color: #528bff;
+  background: #101b2d;
+  color: #f2f6ff;
+}
+
+.reservation-slot-grid input:focus-visible + span {
+  outline: 2px solid #76a6ff;
+  outline-offset: 2px;
+}
+
+.reservation-slots-empty {
+  margin: 0;
+}
+
+#reservierung-auswahl [data-hook="reserve-button__button"] {
+  border: 1px solid #eee;
+  background: #fff;
+  color: #141414;
+}
+
+#reservierung-auswahl [data-hook="reserve-button__button"]:disabled {
+  opacity: .55;
+}
+
+@media (max-width: 750px) {
+  .reservation-time-slots {
+    margin-top: 24px;
+  }
+
+  .reservation-slot-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .reservation-slot-grid span {
+    min-height: 44px;
+  }
 }
 
 .reservation-details {

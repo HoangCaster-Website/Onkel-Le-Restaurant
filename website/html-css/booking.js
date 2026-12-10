@@ -11,6 +11,10 @@ const earliestDate = `${berlinDate.year}-${berlinDate.month}-${berlinDate.day}`;
 const summaryDateFormatter = new Intl.DateTimeFormat('de-DE', {
   weekday: 'long', day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC',
 });
+const restaurantClock = new Intl.DateTimeFormat('en-GB', {
+  hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZone: 'Europe/Berlin',
+});
+const visibleSlotCount = 15;
 
 for (const field of document.querySelectorAll('.static-booking-date')) {
   const input = field.querySelector('input');
@@ -34,9 +38,35 @@ for (const form of document.querySelectorAll('form[data-reservation-page]')) {
   const time = form.elements.namedItem('preference');
   const guests = form.elements.namedItem('guests');
   const submit = form.querySelector('[popovertarget="reservierung-hinweis"]');
+  const slotPicker = form.querySelector('[data-reservation-slots]');
+  const times = [...time.options].filter(option => option.value);
+  const timePrompt = time.querySelector('option[value=""]');
+
+  function refreshTimes() {
+    const day = parseReservationDate(date.value);
+    const weekend = day && (day.getUTCDay() === 0 || day.getUTCDay() === 6);
+    const timeNow = date.value === earliestDate ? restaurantClock.format(new Date()) : '';
+    for (const option of times) {
+      option.disabled = !day || (weekend && option.value < '12:00') || option.value <= timeNow;
+    }
+    const available = times.filter(option => !option.disabled);
+    if (!available.some(option => option.value === time.value)) time.value = available[0]?.value || '';
+    if (timePrompt) timePrompt.textContent = available.length || !day ? 'Uhrzeit wählen' : 'Keine Uhrzeiten';
+    submit.disabled = !time.value;
+    if (slotPicker) renderTimeSlots(slotPicker, available, time.value);
+  }
+
+  date.addEventListener('input', refreshTimes);
+  time.addEventListener('change', refreshTimes);
+  slotPicker?.addEventListener('change', event => {
+    if (event.target.name === 'reservation-slot') time.value = event.target.value;
+  });
 
   form.addEventListener('submit', event => {
     event.preventDefault();
+    const selectedTime = time.value;
+    refreshTimes();
+    if (!time.value || time.value !== selectedTime) return;
     const destination = new URL(form.dataset.reservationPage, location.href);
     destination.search = new URLSearchParams({
       step: 'details', date: date.value, time: time.value, guests: guests.value,
@@ -48,24 +78,58 @@ for (const form of document.querySelectorAll('form[data-reservation-page]')) {
   submit.removeAttribute('aria-haspopup');
 
   const details = document.getElementById('reservierung-details');
-  if (!details) continue;
+  if (details) {
+    const query = new URLSearchParams(location.search);
+    const dateValue = query.get('date') || '';
+    const parsedDate = parseReservationDate(dateValue);
+    const timeOption = times.find(option => option.value === query.get('time'));
+    const guestOption = [...guests.options].find(option => option.value && option.value === query.get('guests'));
+    if (parsedDate && timeOption && guestOption) {
+      date.value = dateValue;
+      time.value = timeOption.value;
+      guests.value = guestOption.value;
+      date.dispatchEvent(new Event('input'));
+      if (!timeOption.disabled && query.get('step') === 'details') {
+        showDetails(form, details, parsedDate, timeOption.label, guestOption.label);
+      }
+      continue;
+    }
+  }
+  refreshTimes();
+  if (!time.value && date.value === earliestDate) {
+    const tomorrow = parseReservationDate(earliestDate);
+    tomorrow.setUTCDate(tomorrow.getUTCDate() + 1);
+    date.value = tomorrow.toISOString().slice(0, 10);
+    date.dispatchEvent(new Event('input'));
+  }
+}
 
-  const query = new URLSearchParams(location.search);
-  const dateValue = query.get('date') || '';
-  const parsedDate = new Date(`${dateValue}T00:00:00Z`);
-  const timeValue = query.get('time');
-  const guestValue = query.get('guests');
-  const timeOption = [...time.options].find(option => option.value === timeValue);
-  const guestOption = [...guests.options].find(option => option.value === guestValue);
-  const validDate = /^\d{4}-\d{2}-\d{2}$/.test(dateValue) && dateValue >= earliestDate &&
-    Number.isFinite(parsedDate.getTime()) && parsedDate.toISOString().slice(0, 10) === dateValue;
-  if (!validDate || !timeOption || !guestOption) continue;
+function parseReservationDate(value) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(value) || value < earliestDate) return null;
+  const day = new Date(`${value}T00:00:00Z`);
+  return Number.isFinite(day.getTime()) && day.toISOString().slice(0, 10) === value ? day : null;
+}
 
-  date.value = dateValue;
-  date.dispatchEvent(new Event('input'));
-  time.value = timeValue;
-  guests.value = guestValue;
-  if (query.get('step') === 'details') showDetails(form, details, parsedDate, timeOption.label, guestOption.label);
+function renderTimeSlots(picker, available, selected) {
+  const selectedIndex = available.findIndex(option => option.value === selected);
+  const firstCenteredSlot = Math.max(0, selectedIndex - Math.floor(visibleSlotCount / 2));
+  const start = Math.min(firstCenteredSlot, Math.max(0, available.length - visibleSlotCount));
+  const slots = available.slice(start, start + visibleSlotCount).map(option => {
+    const label = document.createElement('label');
+    const radio = document.createElement('input');
+    radio.type = 'radio';
+    radio.name = 'reservation-slot';
+    radio.value = option.value;
+    radio.checked = option.value === selected;
+    const text = document.createElement('span');
+    text.textContent = option.label;
+    label.append(radio, text);
+    return label;
+  });
+
+  picker.querySelector('.reservation-slot-grid').replaceChildren(...slots);
+  picker.querySelector('.reservation-slots-empty').hidden = Boolean(slots.length);
+  picker.hidden = false;
 }
 
 function showDetails(selection, details, date, time, guests) {
