@@ -90,3 +90,48 @@ body:has(.site-dialog[open]){overflow:hidden}
   .site-dialog{padding:16px}
   .archive-cart{right:12px;bottom:15px}
 }
+[data-restaurant-video] {
+  cursor: auto;
+}
+
+.archive-video-play {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 44px;
+  max-width: calc(100% - 24px);
+  padding: 0.55rem 0.95rem;
+  border: 1px solid #fff;
+  border-radius: 4px;
+  background: #000d;
+  color: #fff;
+  font: 600 0.95rem/1.25 system-ui, sans-serif;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.archive-video-play::before {
+  content: "";
+  flex: none;
+  border-block: 0.33rem solid transparent;
+  border-inline-start: 0.55rem solid currentColor;
+}
+
+.archive-video-play[hidden] {
+  display: none;
+}
+
+.archive-video-play:disabled {
+  cursor: wait;
+}
+
+.archive-video-play:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
