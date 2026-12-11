@@ -30,6 +30,30 @@ export function canOrderWith(config, dishes) {
     }));
 }
 
+async function getPickupMethod(operationId, token) {
+  const operationPath = `/restaurants-operations/v1/operations/${encodeURIComponent(operationId)}`;
+  const { timeslotsPerFulfillmentType } = await request(
+    `${operationPath}/first-available-time-slot-per-fulfillment-type`,
+    undefined,
+    { token, method: 'GET' },
+  );
+  const pickup = timeslotsPerFulfillmentType?.find(
+    slot => slot.fulfilmentType === 'PICKUP' && slot.timeSlotStatus === 'AVAILABLE',
+  )?.timeSlot;
+
+  if (pickup?.orderSchedulingType === 'ASAP') return 'PICKUP|ASAP';
+
+  const start = Date.parse(pickup?.startTime);
+  const end = Date.parse(pickup?.endTime);
+  if (pickup?.orderSchedulingType === 'PREORDER' && start > Date.now() && end >= start) {
+    return `PICKUP|${start}|${end}`;
+  }
+
+  const error = new Error('Wix has no available pickup time');
+  error.code = 'DELIVERY_METHOD_NOT_FOUND';
+  throw error;
+}
+
 export async function createPickupCheckout(config, lines, callbacks) {
   const catalogItems = lines.map(({ dish, variant, quantity }) => {
     const item = config.items[dish.id];
@@ -38,7 +62,7 @@ export async function createPickupCheckout(config, lines, callbacks) {
       menuId: config.menuId,
       menuSectionId: item.sectionId,
     };
-    if (variant) options.variantId = item.variants[variant.name];
+    if (variant) options.priceVariant = { id: item.variants[variant.name] };
 
     return {
       quantity,
@@ -53,6 +77,7 @@ export async function createPickupCheckout(config, lines, callbacks) {
   });
   if (!token) throw new Error('Wix visitor session missing');
 
+  const deliveryCode = await getPickupMethod(config.operationId, token);
   const currentCartPath = '/ecom/v2/carts/current';
   const { cart } = await request(`${currentCartPath}/add-line-items`, { catalogItems }, { token });
   if (!cart?.id) throw new Error('Wix cart missing');
@@ -62,7 +87,7 @@ export async function createPickupCheckout(config, lines, callbacks) {
   }, { token, method: 'PATCH' });
 
   await request(`${currentCartPath}/set-delivery-method`, {
-    deliveryMethod: { code: 'PICKUP|ASAP' },
+    deliveryMethod: { code: deliveryCode },
   }, { token });
 
   const { redirectSession } = await request('/_api/redirects-api/v1/redirect-session', {

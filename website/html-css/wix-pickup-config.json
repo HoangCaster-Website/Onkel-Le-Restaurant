@@ -1,6 +1,1048 @@
 {
-  "clientId": "",
-  "operationId": "",
-  "menuId": "",
-  "items": {}
+  "clientId": "b7e21970-bc53-4935-8fae-7b24879df562",
+  "operationId": "48605ac5-53fc-49b4-96b2-87f7636f5ce0",
+  "menuId": "018f03c2-3d1c-4948-9ffa-748826ef0ffd",
+  "items": {
+    "1-1": {
+      "itemId": "5a789317-50b0-4a74-b2f4-e883807989cc",
+      "sectionId": "e6ee1fcd-f145-48ce-a82c-bade3b1d0d11",
+      "variants": {}
+    },
+    "1-2": {
+      "itemId": "ab89342b-3088-43af-aa2b-c91680a11fe7",
+      "sectionId": "e6ee1fcd-f145-48ce-a82c-bade3b1d0d11",
+      "variants": {}
+    },
+    "1-3": {
+      "itemId": "a42c4364-3ae1-432d-a38b-af566abafcd5",
+      "sectionId": "e6ee1fcd-f145-48ce-a82c-bade3b1d0d11",
+      "variants": {
+        "A. Tofu": "8f8d878e-55fa-45ad-92c0-32e50596f24b",
+        "B. Hähnchen": "55a02f41-1a24-4151-9e9a-d08bbbd1afc0",
+        "C. Garnelen": "efa59228-d89a-4687-bd2a-c08da307ec3d"
+      }
+    },
+    "1-4": {
+      "itemId": "49f29d06-e257-46ec-9ec5-96296c0b878b",
+      "sectionId": "e6ee1fcd-f145-48ce-a82c-bade3b1d0d11",
+      "variants": {}
+    },
+    "1-5": {
+      "itemId": "5acf4959-c1f6-47f2-9867-a41ff3ea7ab5",
+      "sectionId": "e6ee1fcd-f145-48ce-a82c-bade3b1d0d11",
+      "variants": {
+        "A. Tofu": "8f8d878e-55fa-45ad-92c0-32e50596f24b",
+        "B. Hähnchen": "55a02f41-1a24-4151-9e9a-d08bbbd1afc0",
+        "C. Garnelen": "efa59228-d89a-4687-bd2a-c08da307ec3d"
+      }
+    },
+    "2-1": {
+      "itemId": "c8358a16-b9d4-43b7-b740-e44e018e0b72",
+      "sectionId": "bb97c456-08ae-4c71-83ff-056600c93a6c",
+      "variants": {}
+    },
+    "2-2": {
+      "itemId": "9cc5e308-436c-49f1-9fc1-683f78abb4d4",
+      "sectionId": "bb97c456-08ae-4c71-83ff-056600c93a6c",
+      "variants": {}
+    },
+    "2-3": {
+      "itemId": "6c6e85e7-6540-4e61-8585-2f7f2495359f",
+      "sectionId": "bb97c456-08ae-4c71-83ff-056600c93a6c",
+      "variants": {}
+    },
+    "2-4": {
+      "itemId": "a33e689c-4c76-4840-948b-76eee3ebd92e",
+      "sectionId": "bb97c456-08ae-4c71-83ff-056600c93a6c",
+      "variants": {}
+    },
+    "2-5": {
+      "itemId": "e64d6a88-fb38-43e9-a2ce-8d446f71b608",
+      "sectionId": "bb97c456-08ae-4c71-83ff-056600c93a6c",
+      "variants": {}
+    },
+    "2-6": {
+      "itemId": "fcf39e9d-06e0-4081-8939-268b8af843aa",
+      "sectionId": "bb97c456-08ae-4c71-83ff-056600c93a6c",
+      "variants": {}
+    },
+    "2-7": {
+      "itemId": "21514682-83df-41ea-8c0f-66d226d3f5b8",
+      "sectionId": "bb97c456-08ae-4c71-83ff-056600c93a6c",
+      "variants": {}
+    },
+    "2-8": {
+      "itemId": "33471566-c16c-4478-9579-be69598d3929",
+      "sectionId": "bb97c456-08ae-4c71-83ff-056600c93a6c",
+      "variants": {}
+    },
+    "3-1": {
+      "itemId": "f237b113-4376-4c44-ba65-2fa47f292951",
+      "sectionId": "7243a7bd-ae9e-4c5e-8031-2e82596e3cc3",
+      "variants": {}
+    },
+    "3-2": {
+      "itemId": "f2c5e873-c381-4262-b249-e202d2ea56db",
+      "sectionId": "7243a7bd-ae9e-4c5e-8031-2e82596e3cc3",
+      "variants": {}
+    },
+    "3-3": {
+      "itemId": "f22b7aa8-96f6-4e3d-a9d2-f6c0fe3db4a2",
+      "sectionId": "7243a7bd-ae9e-4c5e-8031-2e82596e3cc3",
+      "variants": {}
+    },
+    "3-4": {
+      "itemId": "1743d59f-91b0-4a85-87d6-ac95b4491d00",
+      "sectionId": "7243a7bd-ae9e-4c5e-8031-2e82596e3cc3",
+      "variants": {}
+    },
+    "3-5": {
+      "itemId": "f238f782-5e3f-4ea9-9646-85abb93e9e1c",
+      "sectionId": "7243a7bd-ae9e-4c5e-8031-2e82596e3cc3",
+      "variants": {}
+    },
+    "3-6": {
+      "itemId": "37cc901e-e434-416c-88d5-27cf33839d5c",
+      "sectionId": "7243a7bd-ae9e-4c5e-8031-2e82596e3cc3",
+      "variants": {}
+    },
+    "3-7": {
+      "itemId": "2d03b2a3-95df-4203-be0d-ff791a8c54a2",
+      "sectionId": "7243a7bd-ae9e-4c5e-8031-2e82596e3cc3",
+      "variants": {}
+    },
+    "3-8": {
+      "itemId": "b3496412-03d9-4b11-8db5-1adb2d8902d3",
+      "sectionId": "7243a7bd-ae9e-4c5e-8031-2e82596e3cc3",
+      "variants": {}
+    },
+    "3-9": {
+      "itemId": "fa15d05e-ea43-4d73-91cf-7fa47ea0818d",
+      "sectionId": "7243a7bd-ae9e-4c5e-8031-2e82596e3cc3",
+      "variants": {}
+    },
+    "3-10": {
+      "itemId": "1d4d2a1a-aedc-484e-ac4f-aeb119820eb9",
+      "sectionId": "7243a7bd-ae9e-4c5e-8031-2e82596e3cc3",
+      "variants": {}
+    },
+    "3-11": {
+      "itemId": "375d75d0-4152-400d-aa8e-a6b00b0be241",
+      "sectionId": "7243a7bd-ae9e-4c5e-8031-2e82596e3cc3",
+      "variants": {
+        "A. Tofu": "8f8d878e-55fa-45ad-92c0-32e50596f24b",
+        "B. Hähnchen": "55a02f41-1a24-4151-9e9a-d08bbbd1afc0",
+        "C. Garnelen": "efa59228-d89a-4687-bd2a-c08da307ec3d"
+      }
+    },
+    "3-12": {
+      "itemId": "5e95108f-9eec-413e-97a7-23d189e00e36",
+      "sectionId": "7243a7bd-ae9e-4c5e-8031-2e82596e3cc3",
+      "variants": {}
+    },
+    "3-13": {
+      "itemId": "9cc31fad-ce84-407e-a97a-4a56ece61edd",
+      "sectionId": "7243a7bd-ae9e-4c5e-8031-2e82596e3cc3",
+      "variants": {}
+    },
+    "3-14": {
+      "itemId": "c341daa3-b748-40f2-b4ec-de97daf2cedb",
+      "sectionId": "7243a7bd-ae9e-4c5e-8031-2e82596e3cc3",
+      "variants": {}
+    },
+    "3-15": {
+      "itemId": "d74c0657-2e8b-4be8-a4b6-af2f786e9d1e",
+      "sectionId": "7243a7bd-ae9e-4c5e-8031-2e82596e3cc3",
+      "variants": {}
+    },
+    "3-16": {
+      "itemId": "e8175d72-4c13-4e43-85e0-a5e87f59ad4b",
+      "sectionId": "7243a7bd-ae9e-4c5e-8031-2e82596e3cc3",
+      "variants": {}
+    },
+    "3-17": {
+      "itemId": "ea0801a5-c48b-455c-aac8-2e60ee067109",
+      "sectionId": "7243a7bd-ae9e-4c5e-8031-2e82596e3cc3",
+      "variants": {}
+    },
+    "3-18": {
+      "itemId": "3b815d9e-73de-4f51-bbac-f8daab5b6b95",
+      "sectionId": "7243a7bd-ae9e-4c5e-8031-2e82596e3cc3",
+      "variants": {}
+    },
+    "3-19": {
+      "itemId": "e19cab39-d2fe-45a1-aac9-ab37609ba5d2",
+      "sectionId": "7243a7bd-ae9e-4c5e-8031-2e82596e3cc3",
+      "variants": {}
+    },
+    "4-1": {
+      "itemId": "bdae8712-2749-4a90-b61b-bcd8fa673818",
+      "sectionId": "95e91cad-2086-4a8f-a1ce-2c377ec647d7",
+      "variants": {
+        "A. Tofu": "8f8d878e-55fa-45ad-92c0-32e50596f24b",
+        "B. Gegrilltes Hähnchenbrustfilet": "3a67307f-af4f-40ea-a849-682e727de811",
+        "C. Entrecôte": "afadbfb6-72dc-4c51-9dac-497e19eddb26",
+        "D. Gegrillte Barbarie-Entenbrust": "16b4e14c-70d0-4234-afdd-fa41804eec19",
+        "E. Wildfang Riesengarnelen": "10964bb8-14cb-4794-b517-c295d5bbc1fa",
+        "F. Gegrilltes Lachsfilet": "6f3defc0-8d1e-49b5-84bf-ee43fc0a0cbe",
+        "G. Gegrilltes Thunfischfilet": "08f3aa81-acee-41da-b4f6-78e69eb1def3"
+      }
+    },
+    "5-1": {
+      "itemId": "ed5519f9-c3a1-49bd-b696-e2ee3592afd3",
+      "sectionId": "6ba8c316-a354-473e-8d2e-fa6a01015b96",
+      "variants": {}
+    },
+    "5-2": {
+      "itemId": "37ba98b7-5c09-496d-8095-d7857ea7b76f",
+      "sectionId": "6ba8c316-a354-473e-8d2e-fa6a01015b96",
+      "variants": {
+        "A. Tofu": "8f8d878e-55fa-45ad-92c0-32e50596f24b",
+        "B. Hühnerfleisch": "9e9e797b-9b8b-4ad1-85d0-6df64ee12446",
+        "C. Rindfleisch": "5674d8dd-d451-49cd-bbbf-2e342ca60d6c",
+        "D. Garnelen": "8935d475-b16e-4796-b717-8e8b9f4241d6"
+      }
+    },
+    "5-3": {
+      "itemId": "ebe647ad-60e7-42b1-ac29-008dc453f8cb",
+      "sectionId": "6ba8c316-a354-473e-8d2e-fa6a01015b96",
+      "variants": {
+        "A. Tofu": "8f8d878e-55fa-45ad-92c0-32e50596f24b",
+        "B. Hühnerfleisch": "9e9e797b-9b8b-4ad1-85d0-6df64ee12446",
+        "C. Rindfleisch": "5674d8dd-d451-49cd-bbbf-2e342ca60d6c",
+        "D. Garnelen": "8935d475-b16e-4796-b717-8e8b9f4241d6",
+        "E.Spezial:Jakobsmuschel, Garnelen, Lachs": "a5c9c8d0-61b2-4c3a-b340-acf4c5a08622"
+      }
+    },
+    "5-4": {
+      "itemId": "8d2f2bb5-414f-4ada-a487-6f01a31d0351",
+      "sectionId": "6ba8c316-a354-473e-8d2e-fa6a01015b96",
+      "variants": {}
+    },
+    "6-1": {
+      "itemId": "700c8aff-30f4-4f02-9b9f-b035b6e6fa72",
+      "sectionId": "20ee1d29-14d1-4157-99b6-12fb305dd9ae",
+      "variants": {}
+    },
+    "6-2": {
+      "itemId": "ff253a51-adba-43ce-9f17-938660ddddc0",
+      "sectionId": "20ee1d29-14d1-4157-99b6-12fb305dd9ae",
+      "variants": {}
+    },
+    "6-3": {
+      "itemId": "49dfe6dc-3536-4e6a-a548-a6b0df9aa131",
+      "sectionId": "20ee1d29-14d1-4157-99b6-12fb305dd9ae",
+      "variants": {}
+    },
+    "6-4": {
+      "itemId": "9de34207-2cdb-49c8-bf1b-716caec1cedb",
+      "sectionId": "20ee1d29-14d1-4157-99b6-12fb305dd9ae",
+      "variants": {}
+    },
+    "6-5": {
+      "itemId": "84f1e76c-e8cb-46c5-801f-a42f8bb0eb22",
+      "sectionId": "20ee1d29-14d1-4157-99b6-12fb305dd9ae",
+      "variants": {}
+    },
+    "6-6": {
+      "itemId": "79c8cefc-3208-4707-a1b5-1255dc09a6cb",
+      "sectionId": "20ee1d29-14d1-4157-99b6-12fb305dd9ae",
+      "variants": {}
+    },
+    "7-1": {
+      "itemId": "4a9f56ab-f84c-4ac7-9842-45568f717059",
+      "sectionId": "96057661-e567-4cc9-868c-a934de13e6b2",
+      "variants": {}
+    },
+    "7-2": {
+      "itemId": "4b000758-e9de-4475-b2f1-43a8b1f82af3",
+      "sectionId": "96057661-e567-4cc9-868c-a934de13e6b2",
+      "variants": {}
+    },
+    "7-3": {
+      "itemId": "0392ab16-8b7c-473d-8562-7ee20578d3aa",
+      "sectionId": "96057661-e567-4cc9-868c-a934de13e6b2",
+      "variants": {}
+    },
+    "7-4": {
+      "itemId": "7a269309-b534-471c-b01e-bb018a17373a",
+      "sectionId": "96057661-e567-4cc9-868c-a934de13e6b2",
+      "variants": {}
+    },
+    "7-5": {
+      "itemId": "52a4cd5f-d882-4aa9-a60a-d37350f7f439",
+      "sectionId": "96057661-e567-4cc9-868c-a934de13e6b2",
+      "variants": {
+        "A. Tofu": "8f8d878e-55fa-45ad-92c0-32e50596f24b",
+        "B. Hähnchen": "55a02f41-1a24-4151-9e9a-d08bbbd1afc0",
+        "C. Rindfleisch": "5674d8dd-d451-49cd-bbbf-2e342ca60d6c",
+        "D. Garnelen": "8935d475-b16e-4796-b717-8e8b9f4241d6"
+      }
+    },
+    "8-1": {
+      "itemId": "a749d97e-2d89-4de7-9f77-1fc196135a2f",
+      "sectionId": "d3015704-b789-4820-9047-2e47f6a2de20",
+      "variants": {}
+    },
+    "8-2": {
+      "itemId": "ec3c03b6-41cd-4f21-8405-b079d41d1cdb",
+      "sectionId": "d3015704-b789-4820-9047-2e47f6a2de20",
+      "variants": {}
+    },
+    "8-3": {
+      "itemId": "cb41a52a-49d9-45fd-a641-454e4e1eb233",
+      "sectionId": "d3015704-b789-4820-9047-2e47f6a2de20",
+      "variants": {}
+    },
+    "8-4": {
+      "itemId": "d4bbf0ba-5741-470c-9a20-7897aab7effe",
+      "sectionId": "d3015704-b789-4820-9047-2e47f6a2de20",
+      "variants": {}
+    },
+    "8-5": {
+      "itemId": "c3696308-7659-45a1-a441-879f51cb335b",
+      "sectionId": "d3015704-b789-4820-9047-2e47f6a2de20",
+      "variants": {}
+    },
+    "9-1": {
+      "itemId": "7f49e87c-81bc-4ea3-870b-5fecef546079",
+      "sectionId": "726e64e2-8f24-4dbf-9c95-c75f193cb588",
+      "variants": {
+        "A. Tofu": "8f8d878e-55fa-45ad-92c0-32e50596f24b",
+        "B. Hühnerfleisch": "9e9e797b-9b8b-4ad1-85d0-6df64ee12446",
+        "C. Rindfleisch": "5674d8dd-d451-49cd-bbbf-2e342ca60d6c",
+        "D. Garnelen": "8935d475-b16e-4796-b717-8e8b9f4241d6",
+        "E. Knusprige Hähnchenbrust": "5b9a8a17-c3da-439b-8c59-dd8d7364eaf3",
+        "F. Knusprige Ente Kross": "22185871-8a79-4e3c-a2dc-3eb547e22a8b",
+        "G. Knusprige Hähnchenkeule": "baa25c70-ef1c-4009-9675-228af6673975",
+        "H. Gegrillte Hähnchenkeule": "f750079e-b126-4096-abb5-4a5da18ed299",
+        "I. Gegrillte Hähnchenbrust": "def953b1-652d-410a-9254-0f3ca62375fc",
+        "J. Gegrillter Lachs": "b3c3477a-849c-409d-aafd-d90ab590eebd",
+        "K. Tempura (4 Stk.)": "3ecac459-1893-4aa5-99ec-ac153419eb62",
+        "L. Karaage-Huhn": "96b679b7-0942-4f0a-8ce6-b52d935bed1b"
+      }
+    },
+    "9-2": {
+      "itemId": "ab1a13bb-5018-4627-b063-a1974c046d05",
+      "sectionId": "726e64e2-8f24-4dbf-9c95-c75f193cb588",
+      "variants": {
+        "A. Tofu": "8f8d878e-55fa-45ad-92c0-32e50596f24b",
+        "B. Hühnerfleisch": "9e9e797b-9b8b-4ad1-85d0-6df64ee12446",
+        "C. Rindfleisch": "5674d8dd-d451-49cd-bbbf-2e342ca60d6c",
+        "D. Garnelen": "8935d475-b16e-4796-b717-8e8b9f4241d6",
+        "E. Knusprige Hähnchenbrust": "5b9a8a17-c3da-439b-8c59-dd8d7364eaf3",
+        "F. Knusprige Ente Kross": "22185871-8a79-4e3c-a2dc-3eb547e22a8b",
+        "G. Knusprige Hähnchenkeule": "baa25c70-ef1c-4009-9675-228af6673975",
+        "H. Gegrillte Hähnchenkeule": "f750079e-b126-4096-abb5-4a5da18ed299",
+        "I. Gegrillte Hähnchenbrust": "def953b1-652d-410a-9254-0f3ca62375fc",
+        "J. Gegrillter Lachs": "b3c3477a-849c-409d-aafd-d90ab590eebd",
+        "K. Tempura (4 Stk.)": "3ecac459-1893-4aa5-99ec-ac153419eb62",
+        "L. Karaage-Huhn": "96b679b7-0942-4f0a-8ce6-b52d935bed1b"
+      }
+    },
+    "9-3": {
+      "itemId": "23b29fc1-9ae9-4680-bdc3-f53f367d3d5b",
+      "sectionId": "726e64e2-8f24-4dbf-9c95-c75f193cb588",
+      "variants": {
+        "A. Tofu": "8f8d878e-55fa-45ad-92c0-32e50596f24b",
+        "B. Hühnerfleisch": "9e9e797b-9b8b-4ad1-85d0-6df64ee12446",
+        "C. Rindfleisch": "5674d8dd-d451-49cd-bbbf-2e342ca60d6c",
+        "D. Garnelen": "8935d475-b16e-4796-b717-8e8b9f4241d6",
+        "E. Knusprige Hähnchenbrust": "5b9a8a17-c3da-439b-8c59-dd8d7364eaf3",
+        "F. Knusprige Ente Kross": "22185871-8a79-4e3c-a2dc-3eb547e22a8b",
+        "G. Knusprige Hähnchenkeule": "baa25c70-ef1c-4009-9675-228af6673975",
+        "H. Gegrillte Hähnchenkeule": "f750079e-b126-4096-abb5-4a5da18ed299",
+        "I. Gegrillte Hähnchenbrust": "def953b1-652d-410a-9254-0f3ca62375fc",
+        "J. Gegrillter Lachs": "b3c3477a-849c-409d-aafd-d90ab590eebd",
+        "K. Tempura (4 Stk.)": "3ecac459-1893-4aa5-99ec-ac153419eb62",
+        "L. Karaage-Huhn": "96b679b7-0942-4f0a-8ce6-b52d935bed1b"
+      }
+    },
+    "9-4": {
+      "itemId": "7ef9d2fb-7231-4816-9f31-bd6622fe83ff",
+      "sectionId": "726e64e2-8f24-4dbf-9c95-c75f193cb588",
+      "variants": {
+        "A. Tofu": "8f8d878e-55fa-45ad-92c0-32e50596f24b",
+        "B. Hühnerfleisch": "9e9e797b-9b8b-4ad1-85d0-6df64ee12446",
+        "C. Rindfleisch": "5674d8dd-d451-49cd-bbbf-2e342ca60d6c",
+        "D. Garnelen": "8935d475-b16e-4796-b717-8e8b9f4241d6",
+        "E. Knusprige Hähnchenbrust": "5b9a8a17-c3da-439b-8c59-dd8d7364eaf3",
+        "F. Knusprige Ente Kross": "22185871-8a79-4e3c-a2dc-3eb547e22a8b",
+        "G. Knusprige Hähnchenkeule": "baa25c70-ef1c-4009-9675-228af6673975",
+        "H. Gegrillte Hähnchenkeule": "f750079e-b126-4096-abb5-4a5da18ed299",
+        "I. Gegrillte Hähnchenbrust": "def953b1-652d-410a-9254-0f3ca62375fc",
+        "J. Gegrillter Lachs": "b3c3477a-849c-409d-aafd-d90ab590eebd",
+        "K. Tempura (4 Stk.)": "3ecac459-1893-4aa5-99ec-ac153419eb62",
+        "L. Karaage-Huhn": "96b679b7-0942-4f0a-8ce6-b52d935bed1b"
+      }
+    },
+    "9-5": {
+      "itemId": "1965173f-b217-4119-8308-e7b81c48815b",
+      "sectionId": "726e64e2-8f24-4dbf-9c95-c75f193cb588",
+      "variants": {
+        "A. Tofu": "8f8d878e-55fa-45ad-92c0-32e50596f24b",
+        "B. Hühnerfleisch": "9e9e797b-9b8b-4ad1-85d0-6df64ee12446",
+        "C. Rindfleisch": "5674d8dd-d451-49cd-bbbf-2e342ca60d6c",
+        "D. Garnelen": "8935d475-b16e-4796-b717-8e8b9f4241d6",
+        "E. Knusprige Hähnchenbrust": "5b9a8a17-c3da-439b-8c59-dd8d7364eaf3",
+        "F. Knusprige Ente Kross": "22185871-8a79-4e3c-a2dc-3eb547e22a8b",
+        "G. Knusprige Hähnchenkeule": "baa25c70-ef1c-4009-9675-228af6673975",
+        "H. Gegrillte Hähnchenkeule": "f750079e-b126-4096-abb5-4a5da18ed299",
+        "I. Gegrillte Hähnchenbrust": "def953b1-652d-410a-9254-0f3ca62375fc",
+        "J. Gegrillter Lachs": "b3c3477a-849c-409d-aafd-d90ab590eebd",
+        "K. Tempura (4 Stk.)": "3ecac459-1893-4aa5-99ec-ac153419eb62",
+        "L. Karaage-Huhn": "96b679b7-0942-4f0a-8ce6-b52d935bed1b"
+      }
+    },
+    "9-6": {
+      "itemId": "77f8b7d1-265c-4376-8505-57b173890ccb",
+      "sectionId": "726e64e2-8f24-4dbf-9c95-c75f193cb588",
+      "variants": {
+        "A. Tofu": "8f8d878e-55fa-45ad-92c0-32e50596f24b",
+        "B. Hühnerfleisch": "9e9e797b-9b8b-4ad1-85d0-6df64ee12446",
+        "C. Rindfleisch": "5674d8dd-d451-49cd-bbbf-2e342ca60d6c",
+        "D. Garnelen": "8935d475-b16e-4796-b717-8e8b9f4241d6",
+        "E. Knusprige Hähnchenbrust": "5b9a8a17-c3da-439b-8c59-dd8d7364eaf3",
+        "F. Knusprige Ente Kross": "22185871-8a79-4e3c-a2dc-3eb547e22a8b",
+        "G. Knusprige Hähnchenkeule": "baa25c70-ef1c-4009-9675-228af6673975",
+        "H. Gegrillte Hähnchenkeule": "f750079e-b126-4096-abb5-4a5da18ed299",
+        "I. Gegrillte Hähnchenbrust": "def953b1-652d-410a-9254-0f3ca62375fc",
+        "J. Gegrillter Lachs": "b3c3477a-849c-409d-aafd-d90ab590eebd",
+        "K. Tempura (4 Stk.)": "3ecac459-1893-4aa5-99ec-ac153419eb62",
+        "L. Karaage-Huhn": "96b679b7-0942-4f0a-8ce6-b52d935bed1b"
+      }
+    },
+    "10-1": {
+      "itemId": "3d4fec3f-b6a0-4427-b17e-103211dc9969",
+      "sectionId": "3f0eabd6-55c5-482e-a231-88ac1aa0f04f",
+      "variants": {
+        "A. Tofu": "8f8d878e-55fa-45ad-92c0-32e50596f24b",
+        "B. Hühnerfleisch": "9e9e797b-9b8b-4ad1-85d0-6df64ee12446",
+        "C. Rindfleisch": "5674d8dd-d451-49cd-bbbf-2e342ca60d6c",
+        "D. Garnelen": "8935d475-b16e-4796-b717-8e8b9f4241d6",
+        "E. Knusprige Hähnchenbrust": "5b9a8a17-c3da-439b-8c59-dd8d7364eaf3",
+        "F. Knusprige Ente Kross": "22185871-8a79-4e3c-a2dc-3eb547e22a8b",
+        "G. Knusprige Hähnchenkeule": "baa25c70-ef1c-4009-9675-228af6673975",
+        "H. Gegrillte Hähnchenkeule": "f750079e-b126-4096-abb5-4a5da18ed299",
+        "I. Gegrillte Hähnchenbrust": "def953b1-652d-410a-9254-0f3ca62375fc",
+        "J. Gegrillter Lachs": "b3c3477a-849c-409d-aafd-d90ab590eebd",
+        "T. Tempura (4 Stk.)": "c964988a-1f1f-44b0-a215-917bbcb34789"
+      }
+    },
+    "10-2": {
+      "itemId": "2f71bc7b-c6bb-4cf0-914e-3b52b88df042",
+      "sectionId": "3f0eabd6-55c5-482e-a231-88ac1aa0f04f",
+      "variants": {
+        "A. Tofu": "8f8d878e-55fa-45ad-92c0-32e50596f24b",
+        "B. Hühnerfleisch": "9e9e797b-9b8b-4ad1-85d0-6df64ee12446",
+        "C. Rindfleisch": "5674d8dd-d451-49cd-bbbf-2e342ca60d6c",
+        "D. Garnelen": "8935d475-b16e-4796-b717-8e8b9f4241d6",
+        "E. Knusprige Hähnchenbrust": "5b9a8a17-c3da-439b-8c59-dd8d7364eaf3",
+        "F. Knusprige Ente Kross": "22185871-8a79-4e3c-a2dc-3eb547e22a8b",
+        "G. Knusprige Hähnchenkeule": "baa25c70-ef1c-4009-9675-228af6673975",
+        "H. Gegrillte Hähnchenkeule": "f750079e-b126-4096-abb5-4a5da18ed299",
+        "I. Gegrillte Hähnchenbrust": "def953b1-652d-410a-9254-0f3ca62375fc",
+        "J. Gegrillter Lachs": "b3c3477a-849c-409d-aafd-d90ab590eebd",
+        "K. Tempura (4 Stk.)": "3ecac459-1893-4aa5-99ec-ac153419eb62",
+        "L. Karaage-Huhn": "96b679b7-0942-4f0a-8ce6-b52d935bed1b"
+      }
+    },
+    "10-3": {
+      "itemId": "23b19c53-297e-4976-b9e0-836c66a37d67",
+      "sectionId": "3f0eabd6-55c5-482e-a231-88ac1aa0f04f",
+      "variants": {
+        "A. Tofu": "8f8d878e-55fa-45ad-92c0-32e50596f24b",
+        "B. Hühnerfleisch": "9e9e797b-9b8b-4ad1-85d0-6df64ee12446",
+        "C. Rindfleisch": "5674d8dd-d451-49cd-bbbf-2e342ca60d6c",
+        "D. Garnelen": "8935d475-b16e-4796-b717-8e8b9f4241d6",
+        "E. Knusprige Hähnchenbrust": "5b9a8a17-c3da-439b-8c59-dd8d7364eaf3",
+        "F. Knusprige Ente Kross": "22185871-8a79-4e3c-a2dc-3eb547e22a8b",
+        "G. Knusprige Hähnchenkeule": "baa25c70-ef1c-4009-9675-228af6673975",
+        "H. Gegrillte Hähnchenkeule": "f750079e-b126-4096-abb5-4a5da18ed299",
+        "I. Gegrillte Hähnchenbrust": "def953b1-652d-410a-9254-0f3ca62375fc",
+        "J. Gegrillter Lachs": "b3c3477a-849c-409d-aafd-d90ab590eebd",
+        "K. Tempura (4 Stk.)": "3ecac459-1893-4aa5-99ec-ac153419eb62",
+        "L. Karaage-Huhn": "96b679b7-0942-4f0a-8ce6-b52d935bed1b"
+      }
+    },
+    "10-4": {
+      "itemId": "637f3e22-8b71-43a2-88a1-9883e5eeaaa9",
+      "sectionId": "3f0eabd6-55c5-482e-a231-88ac1aa0f04f",
+      "variants": {
+        "A. Tofu": "8f8d878e-55fa-45ad-92c0-32e50596f24b",
+        "B. Hühnerfleisch": "9e9e797b-9b8b-4ad1-85d0-6df64ee12446",
+        "C. Rindfleisch": "5674d8dd-d451-49cd-bbbf-2e342ca60d6c",
+        "D. Garnelen": "8935d475-b16e-4796-b717-8e8b9f4241d6",
+        "E. Knusprige Hähnchenbrust": "5b9a8a17-c3da-439b-8c59-dd8d7364eaf3",
+        "F. Knusprige Ente Kross": "22185871-8a79-4e3c-a2dc-3eb547e22a8b",
+        "G. Knusprige Hähnchenkeule": "baa25c70-ef1c-4009-9675-228af6673975",
+        "H. Gegrillte Hähnchenkeule": "f750079e-b126-4096-abb5-4a5da18ed299",
+        "I. Gegrillte Hähnchenbrust": "def953b1-652d-410a-9254-0f3ca62375fc",
+        "J. Gegrillter Lachs": "b3c3477a-849c-409d-aafd-d90ab590eebd",
+        "K. Tempura (4 Stk.)": "3ecac459-1893-4aa5-99ec-ac153419eb62",
+        "L. Karaage-Huhn": "96b679b7-0942-4f0a-8ce6-b52d935bed1b"
+      }
+    },
+    "11-1": {
+      "itemId": "e86696d9-666e-4d81-9434-fbf336f100b4",
+      "sectionId": "a2ee65ec-203b-4cc1-b17a-85903026fcc9",
+      "variants": {}
+    },
+    "11-2": {
+      "itemId": "1c068be2-3409-44e9-b2d4-97c04c4b4e45",
+      "sectionId": "a2ee65ec-203b-4cc1-b17a-85903026fcc9",
+      "variants": {}
+    },
+    "11-3": {
+      "itemId": "0572882e-c800-4663-8c86-6fc228f8f280",
+      "sectionId": "a2ee65ec-203b-4cc1-b17a-85903026fcc9",
+      "variants": {}
+    },
+    "11-4": {
+      "itemId": "72c865ce-8fb1-4365-b24c-4c323813438e",
+      "sectionId": "a2ee65ec-203b-4cc1-b17a-85903026fcc9",
+      "variants": {}
+    },
+    "11-5": {
+      "itemId": "c876298e-3308-4b08-9581-005086a83caa",
+      "sectionId": "a2ee65ec-203b-4cc1-b17a-85903026fcc9",
+      "variants": {
+        "A. Tofu": "8f8d878e-55fa-45ad-92c0-32e50596f24b",
+        "B. Rind": "f3cd10ca-2ee8-438d-ae31-3206779d5edf"
+      }
+    },
+    "11-6": {
+      "itemId": "529a3ae8-85b9-4b0d-af07-285b011082f2",
+      "sectionId": "a2ee65ec-203b-4cc1-b17a-85903026fcc9",
+      "variants": {}
+    },
+    "11-7": {
+      "itemId": "91312fbc-1887-46d4-a186-f70b17a3cade",
+      "sectionId": "a2ee65ec-203b-4cc1-b17a-85903026fcc9",
+      "variants": {}
+    },
+    "11-8": {
+      "itemId": "343d913b-a57f-4737-ac8a-18074e5d41fb",
+      "sectionId": "a2ee65ec-203b-4cc1-b17a-85903026fcc9",
+      "variants": {}
+    },
+    "11-9": {
+      "itemId": "8607fd92-80dc-4540-aec3-a7048e1d4340",
+      "sectionId": "a2ee65ec-203b-4cc1-b17a-85903026fcc9",
+      "variants": {}
+    },
+    "11-10": {
+      "itemId": "bfde0923-2aea-4417-bd29-82737bf5c8c7",
+      "sectionId": "a2ee65ec-203b-4cc1-b17a-85903026fcc9",
+      "variants": {}
+    },
+    "12-1": {
+      "itemId": "723bdaad-d253-4d1c-ab62-9ffdeddecd6b",
+      "sectionId": "8ae4f7b1-446d-462d-9186-d0c75dccd1d7",
+      "variants": {}
+    },
+    "12-2": {
+      "itemId": "41340b17-8134-4e50-817c-c24347741f81",
+      "sectionId": "8ae4f7b1-446d-462d-9186-d0c75dccd1d7",
+      "variants": {}
+    },
+    "12-3": {
+      "itemId": "66481459-1358-4661-9ea8-3ed25d5f4108",
+      "sectionId": "8ae4f7b1-446d-462d-9186-d0c75dccd1d7",
+      "variants": {}
+    },
+    "12-4": {
+      "itemId": "e84f3108-d598-48a8-a56a-4192c8502ab6",
+      "sectionId": "8ae4f7b1-446d-462d-9186-d0c75dccd1d7",
+      "variants": {}
+    },
+    "12-5": {
+      "itemId": "19729850-c00d-4098-a521-2bde33d888e0",
+      "sectionId": "8ae4f7b1-446d-462d-9186-d0c75dccd1d7",
+      "variants": {}
+    },
+    "12-6": {
+      "itemId": "c6a57e8f-898b-4af2-9a31-ddc60e32d75b",
+      "sectionId": "8ae4f7b1-446d-462d-9186-d0c75dccd1d7",
+      "variants": {}
+    },
+    "13-1": {
+      "itemId": "57d55da6-948c-410c-a346-23ba810896e4",
+      "sectionId": "f9830dd7-7455-4fd4-aa49-1b460d5315c8",
+      "variants": {}
+    },
+    "13-2": {
+      "itemId": "c9690a91-7ad2-4908-a89e-f151e5724ee1",
+      "sectionId": "f9830dd7-7455-4fd4-aa49-1b460d5315c8",
+      "variants": {}
+    },
+    "13-3": {
+      "itemId": "dbc9fb01-2ea8-4b44-bfbd-ce50718ac2f9",
+      "sectionId": "f9830dd7-7455-4fd4-aa49-1b460d5315c8",
+      "variants": {}
+    },
+    "13-4": {
+      "itemId": "ddf0e51b-27e0-4563-a663-bfa3ce211bae",
+      "sectionId": "f9830dd7-7455-4fd4-aa49-1b460d5315c8",
+      "variants": {}
+    },
+    "13-5": {
+      "itemId": "06079587-f3df-4e2b-9194-bd8aefd48ec3",
+      "sectionId": "f9830dd7-7455-4fd4-aa49-1b460d5315c8",
+      "variants": {}
+    },
+    "13-6": {
+      "itemId": "c74401a1-6799-42dc-ae2d-7a2320ef0b34",
+      "sectionId": "f9830dd7-7455-4fd4-aa49-1b460d5315c8",
+      "variants": {}
+    },
+    "13-7": {
+      "itemId": "22ad0d57-3a9b-4ff8-a31a-7a79fa865282",
+      "sectionId": "f9830dd7-7455-4fd4-aa49-1b460d5315c8",
+      "variants": {}
+    },
+    "13-8": {
+      "itemId": "7f343127-fca4-4edd-8656-4cfacf09129e",
+      "sectionId": "f9830dd7-7455-4fd4-aa49-1b460d5315c8",
+      "variants": {}
+    },
+    "13-9": {
+      "itemId": "d49d0090-9d05-4acf-85a0-3c2d9014d085",
+      "sectionId": "f9830dd7-7455-4fd4-aa49-1b460d5315c8",
+      "variants": {}
+    },
+    "13-10": {
+      "itemId": "c52fefcd-a169-408c-95af-9167014e246c",
+      "sectionId": "f9830dd7-7455-4fd4-aa49-1b460d5315c8",
+      "variants": {}
+    },
+    "13-11": {
+      "itemId": "5a5c70e4-baff-4278-8ac6-0749c0ad4ab8",
+      "sectionId": "f9830dd7-7455-4fd4-aa49-1b460d5315c8",
+      "variants": {}
+    },
+    "13-12": {
+      "itemId": "2b64eff3-0c25-4ceb-b96b-6f802e285a9a",
+      "sectionId": "f9830dd7-7455-4fd4-aa49-1b460d5315c8",
+      "variants": {}
+    },
+    "14-1": {
+      "itemId": "acedd291-9327-4fce-a7f4-a9df5bb7da4b",
+      "sectionId": "07ce7a92-c35a-4bb3-a9b3-1aedf2168d36",
+      "variants": {}
+    },
+    "14-2": {
+      "itemId": "8e6c07df-2f13-473d-ba72-b37f4b851bd8",
+      "sectionId": "07ce7a92-c35a-4bb3-a9b3-1aedf2168d36",
+      "variants": {}
+    },
+    "14-3": {
+      "itemId": "b45d236d-aec8-4323-8de8-f2283584bef7",
+      "sectionId": "07ce7a92-c35a-4bb3-a9b3-1aedf2168d36",
+      "variants": {}
+    },
+    "14-4": {
+      "itemId": "0e195e0e-954b-40be-bbff-4bf7efd3fc8d",
+      "sectionId": "07ce7a92-c35a-4bb3-a9b3-1aedf2168d36",
+      "variants": {}
+    },
+    "14-5": {
+      "itemId": "f194d91a-39c3-437c-a438-98eb5a91e2d0",
+      "sectionId": "07ce7a92-c35a-4bb3-a9b3-1aedf2168d36",
+      "variants": {}
+    },
+    "14-6": {
+      "itemId": "b8591ffd-c684-4d6e-a790-a19d2c084183",
+      "sectionId": "07ce7a92-c35a-4bb3-a9b3-1aedf2168d36",
+      "variants": {}
+    },
+    "14-7": {
+      "itemId": "2dcae550-8f6a-4cee-8352-5b7346682109",
+      "sectionId": "07ce7a92-c35a-4bb3-a9b3-1aedf2168d36",
+      "variants": {}
+    },
+    "14-8": {
+      "itemId": "7bdcbb85-ac92-490a-8e3d-8a425b627257",
+      "sectionId": "07ce7a92-c35a-4bb3-a9b3-1aedf2168d36",
+      "variants": {}
+    },
+    "14-9": {
+      "itemId": "2cdd359b-d7a6-4f93-9236-5002ca2e02cc",
+      "sectionId": "07ce7a92-c35a-4bb3-a9b3-1aedf2168d36",
+      "variants": {}
+    },
+    "14-10": {
+      "itemId": "3814ad54-3e43-4531-af94-e61f55e3facf",
+      "sectionId": "07ce7a92-c35a-4bb3-a9b3-1aedf2168d36",
+      "variants": {}
+    },
+    "15-1": {
+      "itemId": "4e5a6850-cc1c-4134-a094-76819c9fe544",
+      "sectionId": "f42cd951-9153-45f4-b3f9-c61565c29952",
+      "variants": {}
+    },
+    "15-2": {
+      "itemId": "750a7d71-6105-44f2-a053-7a33fa57c4f1",
+      "sectionId": "f42cd951-9153-45f4-b3f9-c61565c29952",
+      "variants": {}
+    },
+    "15-3": {
+      "itemId": "5642928a-d540-43ec-9c29-b59b3ccfe8bd",
+      "sectionId": "f42cd951-9153-45f4-b3f9-c61565c29952",
+      "variants": {}
+    },
+    "15-4": {
+      "itemId": "3f4cf347-a134-4e5e-93f9-65796a264186",
+      "sectionId": "f42cd951-9153-45f4-b3f9-c61565c29952",
+      "variants": {}
+    },
+    "15-5": {
+      "itemId": "5e6ca237-6d43-4626-bd79-61dd9c5d5c1b",
+      "sectionId": "f42cd951-9153-45f4-b3f9-c61565c29952",
+      "variants": {}
+    },
+    "15-6": {
+      "itemId": "28fa5bc2-4299-42e4-a1d2-9df518c5b513",
+      "sectionId": "f42cd951-9153-45f4-b3f9-c61565c29952",
+      "variants": {}
+    },
+    "15-7": {
+      "itemId": "30f7702f-ee86-4a7a-a92e-cfaf37173b4f",
+      "sectionId": "f42cd951-9153-45f4-b3f9-c61565c29952",
+      "variants": {}
+    },
+    "15-8": {
+      "itemId": "98191d08-70d4-4eef-9390-26db1eb64bd0",
+      "sectionId": "f42cd951-9153-45f4-b3f9-c61565c29952",
+      "variants": {}
+    },
+    "15-9": {
+      "itemId": "836e327e-a88c-4e56-b400-b6c9e9629b34",
+      "sectionId": "f42cd951-9153-45f4-b3f9-c61565c29952",
+      "variants": {}
+    },
+    "15-10": {
+      "itemId": "fb122c91-f0bc-4337-9c76-b547eebe00a4",
+      "sectionId": "f42cd951-9153-45f4-b3f9-c61565c29952",
+      "variants": {}
+    },
+    "16-1": {
+      "itemId": "160fc7b4-9d36-438e-ac45-d1ebb1dbd88d",
+      "sectionId": "ce1afec7-6b4c-4f5e-8dbd-b35efbab16a2",
+      "variants": {}
+    },
+    "16-2": {
+      "itemId": "0cfe105e-667d-4c42-81a8-6a20d23d29c2",
+      "sectionId": "ce1afec7-6b4c-4f5e-8dbd-b35efbab16a2",
+      "variants": {}
+    },
+    "16-3": {
+      "itemId": "fd22fce3-4ed1-48c0-bc37-c55156ff9217",
+      "sectionId": "ce1afec7-6b4c-4f5e-8dbd-b35efbab16a2",
+      "variants": {}
+    },
+    "16-4": {
+      "itemId": "3cef6f02-1197-423a-81df-ec7f8397b542",
+      "sectionId": "ce1afec7-6b4c-4f5e-8dbd-b35efbab16a2",
+      "variants": {}
+    },
+    "17-1": {
+      "itemId": "a5634a48-7745-438c-813c-ff8fb9ad2f46",
+      "sectionId": "0deaf0b2-c666-46fe-8e5b-d8bbf5d7c68a",
+      "variants": {}
+    },
+    "17-2": {
+      "itemId": "0d3f4af3-4ed0-4033-bb11-11f1037bb60b",
+      "sectionId": "0deaf0b2-c666-46fe-8e5b-d8bbf5d7c68a",
+      "variants": {}
+    },
+    "17-3": {
+      "itemId": "8adaf673-c134-46d2-bc06-1064146f9977",
+      "sectionId": "0deaf0b2-c666-46fe-8e5b-d8bbf5d7c68a",
+      "variants": {}
+    },
+    "17-4": {
+      "itemId": "24390958-12b0-457b-9ed2-d4ae9cd1a487",
+      "sectionId": "0deaf0b2-c666-46fe-8e5b-d8bbf5d7c68a",
+      "variants": {}
+    },
+    "17-5": {
+      "itemId": "d79fe319-2dec-4443-bc49-ed0dd6f53d40",
+      "sectionId": "0deaf0b2-c666-46fe-8e5b-d8bbf5d7c68a",
+      "variants": {}
+    },
+    "17-6": {
+      "itemId": "58127c5e-0022-4791-ab2a-101a65d75e26",
+      "sectionId": "0deaf0b2-c666-46fe-8e5b-d8bbf5d7c68a",
+      "variants": {}
+    },
+    "18-1": {
+      "itemId": "f423f787-de0d-4d4a-8d98-cf32fd1dadb6",
+      "sectionId": "97187bf7-0b2a-4549-80ac-0e992f1adb7c",
+      "variants": {}
+    },
+    "18-2": {
+      "itemId": "8ba5aa6f-b9a8-48b5-8da6-c273366ae9fc",
+      "sectionId": "97187bf7-0b2a-4549-80ac-0e992f1adb7c",
+      "variants": {}
+    },
+    "18-3": {
+      "itemId": "e0afcedb-8732-4f47-b979-bde41cd0d521",
+      "sectionId": "97187bf7-0b2a-4549-80ac-0e992f1adb7c",
+      "variants": {}
+    },
+    "18-4": {
+      "itemId": "09ecf23b-84aa-414b-9626-7404eeb93442",
+      "sectionId": "97187bf7-0b2a-4549-80ac-0e992f1adb7c",
+      "variants": {}
+    },
+    "18-5": {
+      "itemId": "771b095b-e0bb-4ecf-8478-9840538bb181",
+      "sectionId": "97187bf7-0b2a-4549-80ac-0e992f1adb7c",
+      "variants": {}
+    },
+    "18-6": {
+      "itemId": "0eca16fd-5d20-4c1b-b8e9-7fe55daba96e",
+      "sectionId": "97187bf7-0b2a-4549-80ac-0e992f1adb7c",
+      "variants": {}
+    },
+    "18-7": {
+      "itemId": "41aa8279-afd5-4568-b936-6c3fd05d3bf1",
+      "sectionId": "97187bf7-0b2a-4549-80ac-0e992f1adb7c",
+      "variants": {}
+    },
+    "18-8": {
+      "itemId": "872513fb-7f9c-4b50-a264-9d614eed43d3",
+      "sectionId": "97187bf7-0b2a-4549-80ac-0e992f1adb7c",
+      "variants": {}
+    },
+    "18-9": {
+      "itemId": "486d2840-bf41-4a09-b170-2e09c8bc7bc4",
+      "sectionId": "97187bf7-0b2a-4549-80ac-0e992f1adb7c",
+      "variants": {}
+    },
+    "19-1": {
+      "itemId": "1448bfaf-3d0d-4a73-8a6e-7052295727ec",
+      "sectionId": "840c1c59-56fa-49ec-a666-3b7a27deac54",
+      "variants": {}
+    },
+    "19-2": {
+      "itemId": "42e0f9db-345f-4699-b044-d51395e5e6ac",
+      "sectionId": "840c1c59-56fa-49ec-a666-3b7a27deac54",
+      "variants": {}
+    },
+    "19-3": {
+      "itemId": "e48c112a-2ca1-4ffa-80f1-5c208bc77735",
+      "sectionId": "840c1c59-56fa-49ec-a666-3b7a27deac54",
+      "variants": {}
+    },
+    "19-4": {
+      "itemId": "9909264b-f5b9-435a-82f1-6d81d2c72ba1",
+      "sectionId": "840c1c59-56fa-49ec-a666-3b7a27deac54",
+      "variants": {}
+    },
+    "19-5": {
+      "itemId": "f02a96a2-c8dd-4544-a78e-54b8fb8b9bda",
+      "sectionId": "840c1c59-56fa-49ec-a666-3b7a27deac54",
+      "variants": {}
+    },
+    "19-6": {
+      "itemId": "f004874b-24f6-412f-bfc9-d70c93625967",
+      "sectionId": "840c1c59-56fa-49ec-a666-3b7a27deac54",
+      "variants": {}
+    },
+    "19-7": {
+      "itemId": "60418c0b-3737-4bf8-972d-de535db37f2d",
+      "sectionId": "840c1c59-56fa-49ec-a666-3b7a27deac54",
+      "variants": {}
+    },
+    "19-8": {
+      "itemId": "3ae85250-7fde-49b5-b99c-ccc6493cd342",
+      "sectionId": "840c1c59-56fa-49ec-a666-3b7a27deac54",
+      "variants": {}
+    },
+    "19-9": {
+      "itemId": "87a8c513-e8a0-4b69-a1f4-7e8bdf12e9b1",
+      "sectionId": "840c1c59-56fa-49ec-a666-3b7a27deac54",
+      "variants": {}
+    },
+    "19-10": {
+      "itemId": "88fa81fd-20b2-4161-ac7c-af7e2728957e",
+      "sectionId": "840c1c59-56fa-49ec-a666-3b7a27deac54",
+      "variants": {}
+    },
+    "19-11": {
+      "itemId": "bfd9eefd-e3fc-4dc3-9354-99139b3bc4c2",
+      "sectionId": "840c1c59-56fa-49ec-a666-3b7a27deac54",
+      "variants": {}
+    },
+    "19-12": {
+      "itemId": "8b0dcf7f-2bd2-4013-83f5-3368a76d069c",
+      "sectionId": "840c1c59-56fa-49ec-a666-3b7a27deac54",
+      "variants": {}
+    },
+    "19-13": {
+      "itemId": "d98496a2-3cd5-488a-89cd-5da6f50cc3d4",
+      "sectionId": "840c1c59-56fa-49ec-a666-3b7a27deac54",
+      "variants": {}
+    },
+    "19-14": {
+      "itemId": "e4e67e2d-10bc-482d-a703-ef088e75b426",
+      "sectionId": "840c1c59-56fa-49ec-a666-3b7a27deac54",
+      "variants": {}
+    },
+    "19-15": {
+      "itemId": "4947ee62-cf4b-4f01-b3f2-edfab2ecb130",
+      "sectionId": "840c1c59-56fa-49ec-a666-3b7a27deac54",
+      "variants": {}
+    },
+    "20-1": {
+      "itemId": "6cf21fee-3ff7-4451-abdb-b8dab8a9d815",
+      "sectionId": "ec5fe9c3-802c-498c-82ba-7453fb5a1ade",
+      "variants": {
+        "4 Stück": "307e6b47-a987-4f7d-b72e-b22a5d1cfebd",
+        "8 Stück": "1df9e814-d71e-4716-b827-bd35a287a3df"
+      }
+    },
+    "20-2": {
+      "itemId": "aed5fd01-2b97-46da-ba71-6dfd30456d3c",
+      "sectionId": "ec5fe9c3-802c-498c-82ba-7453fb5a1ade",
+      "variants": {
+        "4 Stück": "307e6b47-a987-4f7d-b72e-b22a5d1cfebd",
+        "8 Stück": "1df9e814-d71e-4716-b827-bd35a287a3df"
+      }
+    },
+    "20-3": {
+      "itemId": "cab8df38-9886-43c2-8bdb-753a206454c0",
+      "sectionId": "ec5fe9c3-802c-498c-82ba-7453fb5a1ade",
+      "variants": {
+        "4 Stück": "307e6b47-a987-4f7d-b72e-b22a5d1cfebd",
+        "8 Stück": "1df9e814-d71e-4716-b827-bd35a287a3df"
+      }
+    },
+    "20-4": {
+      "itemId": "91e71423-6d8f-4925-8f57-1b7dda57bba5",
+      "sectionId": "ec5fe9c3-802c-498c-82ba-7453fb5a1ade",
+      "variants": {
+        "4 Stück": "307e6b47-a987-4f7d-b72e-b22a5d1cfebd",
+        "8 Stück": "1df9e814-d71e-4716-b827-bd35a287a3df"
+      }
+    },
+    "20-5": {
+      "itemId": "e17c3b44-941f-4aee-95f3-8876583cd8c0",
+      "sectionId": "ec5fe9c3-802c-498c-82ba-7453fb5a1ade",
+      "variants": {
+        "4 Stück": "307e6b47-a987-4f7d-b72e-b22a5d1cfebd",
+        "8 Stück": "1df9e814-d71e-4716-b827-bd35a287a3df"
+      }
+    },
+    "20-6": {
+      "itemId": "359199cb-1c85-4f0f-b8fc-4aa9562b75f0",
+      "sectionId": "ec5fe9c3-802c-498c-82ba-7453fb5a1ade",
+      "variants": {
+        "4 Stück": "307e6b47-a987-4f7d-b72e-b22a5d1cfebd",
+        "8 Stück": "1df9e814-d71e-4716-b827-bd35a287a3df"
+      }
+    },
+    "21-1": {
+      "itemId": "3d8510f7-dc4d-4dc5-938d-d4f3dd9a9b2b",
+      "sectionId": "35a17236-ea8f-45f4-b870-44cc7e0f6b4e",
+      "variants": {}
+    },
+    "21-2": {
+      "itemId": "120cc22d-67a8-41be-867d-2bb4b6ea1a6e",
+      "sectionId": "35a17236-ea8f-45f4-b870-44cc7e0f6b4e",
+      "variants": {}
+    },
+    "21-3": {
+      "itemId": "9e0d0bdf-55d1-42bb-b495-ea99e223ee22",
+      "sectionId": "35a17236-ea8f-45f4-b870-44cc7e0f6b4e",
+      "variants": {}
+    },
+    "21-4": {
+      "itemId": "9a70c5d0-1581-40b0-8b09-24d194a37b6e",
+      "sectionId": "35a17236-ea8f-45f4-b870-44cc7e0f6b4e",
+      "variants": {}
+    },
+    "21-5": {
+      "itemId": "d512000e-1b44-4b06-987a-3a97730de902",
+      "sectionId": "35a17236-ea8f-45f4-b870-44cc7e0f6b4e",
+      "variants": {}
+    },
+    "21-6": {
+      "itemId": "47bd7b72-5476-4893-bbd3-9bff90dc531a",
+      "sectionId": "35a17236-ea8f-45f4-b870-44cc7e0f6b4e",
+      "variants": {}
+    },
+    "21-7": {
+      "itemId": "1b2a0012-2251-4863-b87f-6dcaf30a0035",
+      "sectionId": "35a17236-ea8f-45f4-b870-44cc7e0f6b4e",
+      "variants": {}
+    },
+    "21-8": {
+      "itemId": "a032e49c-ba3d-4f05-a86a-15a9b3233db8",
+      "sectionId": "35a17236-ea8f-45f4-b870-44cc7e0f6b4e",
+      "variants": {}
+    },
+    "21-9": {
+      "itemId": "b6322ad2-4f63-4294-9142-a77bdc4de641",
+      "sectionId": "35a17236-ea8f-45f4-b870-44cc7e0f6b4e",
+      "variants": {}
+    },
+    "21-10": {
+      "itemId": "ea5c6255-3db9-4665-9463-978d772c6513",
+      "sectionId": "35a17236-ea8f-45f4-b870-44cc7e0f6b4e",
+      "variants": {}
+    },
+    "21-11": {
+      "itemId": "8f53908b-6673-438a-8b78-eb027e1f8418",
+      "sectionId": "35a17236-ea8f-45f4-b870-44cc7e0f6b4e",
+      "variants": {}
+    },
+    "21-12": {
+      "itemId": "c6371091-14bf-4dcc-ab75-da81c4bc917c",
+      "sectionId": "35a17236-ea8f-45f4-b870-44cc7e0f6b4e",
+      "variants": {}
+    },
+    "22-1": {
+      "itemId": "693ed1c2-ac45-4224-a006-9921e0901b85",
+      "sectionId": "f3e62c1b-4917-4f68-925e-f3e77057b395",
+      "variants": {}
+    },
+    "22-2": {
+      "itemId": "fe0c4356-dddc-4d21-b544-f79ae4bf38fc",
+      "sectionId": "f3e62c1b-4917-4f68-925e-f3e77057b395",
+      "variants": {}
+    },
+    "22-3": {
+      "itemId": "70bf7c19-d909-4772-9886-20825eec9376",
+      "sectionId": "f3e62c1b-4917-4f68-925e-f3e77057b395",
+      "variants": {}
+    },
+    "22-4": {
+      "itemId": "90bb1b67-5247-4c19-8d93-71a2a56c8075",
+      "sectionId": "f3e62c1b-4917-4f68-925e-f3e77057b395",
+      "variants": {}
+    },
+    "23-1": {
+      "itemId": "d78b24bd-58c5-45bf-9d17-4e3210ed284e",
+      "sectionId": "cf54a174-fccc-4305-99c3-5be522ec9670",
+      "variants": {}
+    },
+    "23-2": {
+      "itemId": "93e680af-76c2-49b4-8332-1a05c0070cca",
+      "sectionId": "cf54a174-fccc-4305-99c3-5be522ec9670",
+      "variants": {}
+    },
+    "23-3": {
+      "itemId": "822461b4-86de-4024-85f1-37b334a3f39a",
+      "sectionId": "cf54a174-fccc-4305-99c3-5be522ec9670",
+      "variants": {}
+    },
+    "23-4": {
+      "itemId": "e7d7f601-2e0f-4c9f-a16e-116623610d75",
+      "sectionId": "cf54a174-fccc-4305-99c3-5be522ec9670",
+      "variants": {}
+    }
+  }
 }

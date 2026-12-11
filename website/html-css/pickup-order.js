@@ -269,9 +269,9 @@ function setupOrdering(config, dishes) {
     });
     pickup.querySelector('.dialog-actions').prepend(viewCart);
     if (online) {
-      pickup.querySelector('p').textContent = 'Abholung im Onkel Le Restaurant, Pappelallee 19, 10437 Berlin. Die Bestellung wird so bald wie möglich für Sie vorbereitet.';
+      pickup.querySelector('p').textContent = 'Abholung im Onkel Le Restaurant, Pappelallee 19, 10437 Berlin. An der Kasse sehen Sie die nächste verfügbare Abholzeit.';
       const pickupTime = document.getElementById('dispatch-time-label');
-      if (pickupTime) pickupTime.textContent = 'Abholzeit: so bald wie möglich';
+      if (pickupTime) pickupTime.textContent = 'Abholzeit: nächster verfügbarer Termin';
     }
   }
 
@@ -303,7 +303,7 @@ function setupOrdering(config, dishes) {
       checkoutLink.click();
     } catch (error) {
       status.textContent = error.code === 'DELIVERY_METHOD_NOT_FOUND'
-        ? 'Derzeit ist keine sofortige Abholung möglich. Bitte versuchen Sie es später erneut.'
+        ? 'Derzeit ist keine Abholzeit verfügbar. Bitte versuchen Sie es später erneut.'
         : 'Die Wix-Kasse ist momentan nicht erreichbar. Ihr Warenkorb bleibt erhalten.';
     } finally {
       loadingCheckout = false;
