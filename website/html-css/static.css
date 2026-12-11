@@ -967,7 +967,15 @@ body:has(.static-gallery-overlay:target) :is(#site-root, [data-hook="consent-ban
 }
 .reservation-selection-status {
   margin: 0.75rem 0 0;
+  color: #c7c7c7;
+  font: 400 16px/1.45 var(--wix-font-Body-M-family, Arial, sans-serif);
+  overflow-wrap: anywhere;
   text-align: center;
+}
+
+.reservation-selection-status a {
+  color: inherit;
+  text-decoration: underline;
 }
 
 #reservation-submit-status {

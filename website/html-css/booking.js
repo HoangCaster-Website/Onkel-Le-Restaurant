@@ -15,6 +15,7 @@ const restaurantClock = new Intl.DateTimeFormat('en-GB', {
   hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZone: 'Europe/Berlin',
 });
 const visibleSlotCount = 15;
+const largePartyValue = '51'; // The last option represents any group over 50.
 
 for (const field of document.querySelectorAll('.static-booking-date')) {
   const input = field.querySelector('input');
@@ -168,9 +169,9 @@ async function setupLiveSelection(form, details, submit, status, booking) {
   submit.type = 'submit';
   submit.removeAttribute('popovertarget');
   submit.removeAttribute('aria-haspopup');
+  if (booking.requiresApproval) submit.textContent = 'Weiter zur Anfrage';
   for (const option of guests.options) {
-    const size = Number(option.value);
-    option.disabled = size < booking.minPartySize || size > booking.maxPartySize;
+    option.disabled = Number(option.value) < booking.minPartySize;
   }
   if (guests.selectedOptions[0]?.disabled) {
     guests.value = [...guests.options].find(option => !option.disabled)?.value ?? '';
@@ -183,9 +184,10 @@ async function setupLiveSelection(form, details, submit, status, booking) {
   let holdKey;
   let heldSelection;
   if (slotPicker) {
-    slotPicker.querySelector('legend').textContent = 'Bitte ein verfügbares Zeitfenster wählen:';
+    slotPicker.querySelector('legend').textContent = booking.requiresApproval
+      ? 'Bitte wählen Sie Ihre gewünschte Uhrzeit:' : 'Bitte ein verfügbares Zeitfenster wählen:';
     slotPicker.querySelector('.reservation-slots-empty').textContent =
-      'Für diesen Tag sind keine freien Zeiten verfügbar. Bitte wählen Sie ein anderes Datum.';
+      'Für diesen Tag werden keine Uhrzeiten angeboten. Bitte wählen Sie ein anderes Datum.';
     slotPicker.addEventListener('change', event => {
       if (event.target.name === 'reservation-slot') time.value = event.target.value;
     });
@@ -212,9 +214,21 @@ async function setupLiveSelection(form, details, submit, status, booking) {
       announce('Bitte wählen Sie ein gültiges Datum und die Personenanzahl.');
       return;
     }
+    const partySize = Number(guests.value);
+    if (guests.value === largePartyValue || partySize > booking.maxPartySize) {
+      const phone = document.createElement('a');
+      phone.href = 'tel:+493033898338';
+      phone.textContent = '030 33898338';
+      const email = document.createElement('a');
+      email.href = 'mailto:onkelle.restaurant@gmail.com?subject=Tischanfrage%20f%C3%BCr%20eine%20gro%C3%9Fe%20Gruppe';
+      email.textContent = 'onkelle.restaurant@gmail.com';
+      announce('Bitte fragen Sie größere Gruppen direkt beim Restaurant an: ');
+      status.append(phone, ' oder ', email, '.');
+      return;
+    }
     announce('Verfügbare Uhrzeiten werden geladen …');
     try {
-      const slots = await booking.slots(date.value, Number(guests.value), current.signal);
+      const slots = await booking.slots(date.value, partySize, current.signal);
       if (current.signal.aborted) return;
       if (hold?.expiresAt > Date.now() && heldSelection.date === date.value && heldSelection.guests === guests.value) {
         slots.set(heldSelection.time, heldSelection.start);
@@ -224,7 +238,7 @@ async function setupLiveSelection(form, details, submit, status, booking) {
       time.value = slots.has(preferred) ? preferred : time.options[1]?.value ?? '';
       time.disabled = submit.disabled = !time.value;
       updateGrid();
-      announce(!slots.size && !slotPicker ? 'Für dieses Datum ist kein Tisch verfügbar.' : '');
+      announce(!slots.size && !slotPicker ? 'Für dieses Datum werden keine Uhrzeiten angeboten.' : '');
     } catch {
       if (!current.signal.aborted) announce('Freie Zeiten konnten nicht geladen werden. Bitte wählen Sie das Datum erneut oder rufen Sie uns an.');
     }
@@ -245,7 +259,7 @@ async function setupLiveSelection(form, details, submit, status, booking) {
 
     holding = true;
     for (const field of [date, time, guests, submit]) field.disabled = true;
-    announce('Der Tisch wird für Sie gehalten …');
+    announce(booking.requiresApproval ? 'Ihre Anfrage wird vorbereitet …' : 'Der Tisch wird für Sie gehalten …');
     const key = start + '/' + guests.value;
     try {
       if (hold && holdKey !== key && hold.expiresAt > Date.now()) {
@@ -269,7 +283,7 @@ async function setupLiveSelection(form, details, submit, status, booking) {
       announce('');
     } catch {
       await refreshTimes(chosenTime);
-      announce('Der Tisch konnte nicht gehalten werden. Bitte wählen Sie eine andere Uhrzeit oder rufen Sie uns an.');
+      announce('Die Auswahl konnte nicht gespeichert werden. Bitte wählen Sie eine andere Uhrzeit oder rufen Sie uns an.');
     } finally {
       holding = false;
       for (const field of [date, guests]) field.disabled = false;
@@ -367,7 +381,9 @@ function showOnlineDetails(selection, details, date, time, guests, hold, booking
     button.disabled = sending || !seconds;
     if (seconds) {
       const timer = String(Math.floor(seconds / 60)).padStart(2, '0') + ':' + String(seconds % 60).padStart(2, '0');
-      note.textContent = 'Wir halten Ihren Tisch noch ' + timer + ' Minuten.';
+      note.textContent = booking.requiresApproval
+        ? `Sie können Ihre Anfrage noch ${timer} Minuten lang absenden.`
+        : `Wir halten Ihren Tisch noch ${timer} Minuten.`;
     } else {
       note.textContent = 'Die Haltezeit ist abgelaufen. Bitte wählen Sie erneut ein freies Zeitfenster.';
       clearInterval(interval);

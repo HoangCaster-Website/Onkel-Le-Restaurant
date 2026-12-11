@@ -39,6 +39,7 @@ export async function openWixReservations(signal) {
   return {
     minPartySize: min,
     maxPartySize: max,
+    requiresApproval: online.approval?.mode === 'MANUAL',
     async slots(date, partySize, signal) {
       // The restaurant's service hours fit inside one UTC day. Wix limits a request to less than 24 hours.
       const { timeSlots } = await request(`${base}/scheduled-time-slots`, {
